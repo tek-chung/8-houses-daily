@@ -1,0 +1,598 @@
+{
+  "agent": "E",
+  "checked_at": "2026-11-30",
+  "orgs": [
+    {
+      "org_id": "providence-row",
+      "read_status": "ok",
+      "pages_read": [
+        "https://www.providencerow.org.uk/pages/16-volunteer-for-us",
+        "https://www.providencerow.org.uk/pages/421-welcome-area-volunteer",
+        "https://www.providencerow.org.uk/pages/community-volunteers",
+        "https://www.providencerow.org.uk/pages/47-corporate-volunteering",
+        "https://www.providencerow.org.uk/pages/international-student-volunteers",
+        "https://www.providencerow.org.uk/pages/vacancies"
+      ],
+      "volunteer_url_suggestion": null,
+      "org_notes": "All five roles still described on the 421 page; only Art says it is looking for volunteers. Not recorded: corporate team challenges (each carries a £400/£130 business donation) and a semester programme only for US students via IES/Samford. Vacancies page lists staff jobs only.",
+      "org_fields": {},
+      "roles": [
+        {
+          "id": "providence-row-welcome-host",
+          "title": "Welcome Host",
+          "what_youd_do": "Meet visitors at reception and the welcome area, give basic information, hand out supplies and help staff with practical jobs.",
+          "commitment": "unknown",
+          "min_term_months": null,
+          "typical_shift_hours": null,
+          "when": [
+            "flexible"
+          ],
+          "specific_times": null,
+          "activity": "befriending",
+          "location_type": "in_person",
+          "postcode_district": "E1",
+          "who_can_apply": "individual",
+          "screening": {
+            "dbs": "unknown",
+            "references": null,
+            "interview": null,
+            "min_age": null,
+            "induction": "A phone call, a tour, then a taster day before you start."
+          },
+          "skills": [],
+          "eligibility": [],
+          "seasonal_window": null,
+          "next_intake": null,
+          "status": "unknown",
+          "apply_url": "https://www.providencerow.org.uk/pages/421-welcome-area-volunteer",
+          "url_specificity": "role",
+          "stated_places": [],
+          "match": "existing",
+          "evidence": {},
+          "changes_vs_current": []
+        },
+        {
+          "id": "providence-row-garden",
+          "title": "Garden Volunteer",
+          "what_youd_do": "Look after the rooftop garden where food is grown for the kitchen downstairs to cook for clients.",
+          "commitment": "unknown",
+          "min_term_months": null,
+          "typical_shift_hours": null,
+          "when": [
+            "flexible"
+          ],
+          "specific_times": null,
+          "activity": "practical",
+          "location_type": "in_person",
+          "postcode_district": "E1",
+          "who_can_apply": "individual",
+          "screening": {
+            "dbs": "unknown",
+            "references": null,
+            "interview": null,
+            "min_age": null,
+            "induction": "A phone call, a tour, then a taster day before you start."
+          },
+          "skills": [],
+          "eligibility": [],
+          "seasonal_window": null,
+          "next_intake": null,
+          "status": "unknown",
+          "apply_url": "https://www.providencerow.org.uk/pages/421-welcome-area-volunteer",
+          "url_specificity": "role",
+          "stated_places": [],
+          "match": "existing",
+          "evidence": {},
+          "changes_vs_current": []
+        },
+        {
+          "id": "providence-row-kitchen",
+          "title": "Kitchen Assistant",
+          "what_youd_do": "Help the chefs prepare hot food, then serve it and talk with guests at breakfast.",
+          "commitment": "unknown",
+          "min_term_months": null,
+          "typical_shift_hours": null,
+          "when": [
+            "flexible"
+          ],
+          "specific_times": null,
+          "activity": "cooking_serving",
+          "location_type": "in_person",
+          "postcode_district": "E1",
+          "who_can_apply": "individual",
+          "screening": {
+            "dbs": "unknown",
+            "references": null,
+            "interview": null,
+            "min_age": null,
+            "induction": "A phone call, a tour, then a taster day before you start."
+          },
+          "skills": [],
+          "eligibility": [],
+          "seasonal_window": null,
+          "next_intake": null,
+          "status": "unknown",
+          "apply_url": "https://www.providencerow.org.uk/pages/421-welcome-area-volunteer",
+          "url_specificity": "role",
+          "stated_places": [],
+          "match": "existing",
+          "evidence": {},
+          "changes_vs_current": []
+        },
+        {
+          "id": "providence-row-art",
+          "title": "Creative Lead - Art Volunteer",
+          "what_youd_do": "Help run a welcoming creative space where people can make art and find support.",
+          "commitment": "unknown",
+          "min_term_months": null,
+          "typical_shift_hours": null,
+          "when": [
+            "flexible"
+          ],
+          "specific_times": null,
+          "activity": "varies",
+          "location_type": "in_person",
+          "postcode_district": "E1",
+          "who_can_apply": "individual",
+          "screening": {
+            "dbs": "unknown",
+            "references": null,
+            "interview": null,
+            "min_age": null,
+            "induction": "A phone call, a tour, then a taster day before you start."
+          },
+          "skills": [],
+          "eligibility": [],
+          "seasonal_window": null,
+          "next_intake": null,
+          "status": "open",
+          "apply_url": "https://www.providencerow.org.uk/pages/421-welcome-area-volunteer",
+          "url_specificity": "role",
+          "stated_places": [],
+          "match": "existing",
+          "evidence": {
+            "status": {
+              "url": "https://www.providencerow.org.uk/pages/421-welcome-area-volunteer",
+              "quote": "We are looking for artistic volunteers!"
+            }
+          },
+          "changes_vs_current": []
+        },
+        {
+          "id": "providence-row-it",
+          "title": "IT Volunteer",
+          "what_youd_do": "Support staff at the computer drop-in: email set-up, online courses and handing out supplies.",
+          "commitment": "unknown",
+          "min_term_months": null,
+          "typical_shift_hours": null,
+          "when": [
+            "flexible"
+          ],
+          "specific_times": null,
+          "activity": "advice",
+          "location_type": "in_person",
+          "postcode_district": "E1",
+          "who_can_apply": "individual",
+          "screening": {
+            "dbs": "unknown",
+            "references": null,
+            "interview": null,
+            "min_age": null,
+            "induction": "A phone call, a tour, then a taster day before you start."
+          },
+          "skills": [],
+          "eligibility": [],
+          "seasonal_window": null,
+          "next_intake": null,
+          "status": "unknown",
+          "apply_url": "https://www.providencerow.org.uk/pages/421-welcome-area-volunteer",
+          "url_specificity": "role",
+          "stated_places": [],
+          "match": "existing",
+          "evidence": {},
+          "changes_vs_current": []
+        }
+      ],
+      "retire": []
+    },
+    {
+      "org_id": "simon-community",
+      "read_status": "ok",
+      "pages_read": [
+        "https://www.simoncommunity.org.uk/volunteering/",
+        "https://www.simoncommunity.org.uk/contact/"
+      ],
+      "volunteer_url_suggestion": null,
+      "org_notes": "Contact page now says they are getting a high volume of volunteer enquiries and that volunteer positions need you to be in, or able to relocate to, the UK at your own expense. Minibus (over 25, clean licence) and 6-month live-in terms still on the volunteering page; kept unchanged without fresh verbatim quotes.",
+      "org_fields": {},
+      "roles": [
+        {
+          "title": "Live-in Volunteer",
+          "what_youd_do": "Reside in community housing alongside homeless residents, assisting with outreach services, housekeeping chores, and cooking meals.",
+          "commitment": "long_term",
+          "min_term_months": 6,
+          "typical_shift_hours": null,
+          "when": [
+            "flexible"
+          ],
+          "specific_times": "Full-time, living in the community",
+          "activity": "outreach",
+          "location_type": "in_person",
+          "who_can_apply": "individual",
+          "postcode_district": "NW5",
+          "screening": {
+            "dbs": "unknown",
+            "references": null,
+            "interview": null,
+            "min_age": 18,
+            "induction": null
+          },
+          "skills": [],
+          "eligibility": [],
+          "seasonal_window": null,
+          "next_intake": null,
+          "status": "unknown",
+          "apply_url": "https://www.simoncommunity.org.uk/contact/",
+          "url_specificity": "org_volunteer_page",
+          "id": "simon-community-live-in",
+          "stated_places": [],
+          "match": "existing",
+          "evidence": {
+            "screening.min_age": {
+              "url": "https://www.simoncommunity.org.uk/volunteering/",
+              "quote": "Full-time volunteers need to be at least 18 years old."
+            }
+          },
+          "changes_vs_current": []
+        },
+        {
+          "title": "Part-time Outreach Volunteer",
+          "what_youd_do": "Walk designated central London routes to distribute hot drinks, food, clothing, and toiletries to rough sleepers.",
+          "commitment": "flexible",
+          "min_term_months": null,
+          "typical_shift_hours": 2,
+          "when": [
+            "weekday_evening",
+            "weekend_evening"
+          ],
+          "specific_times": "Evening services; at least once every week or two is suggested",
+          "activity": "outreach",
+          "location_type": "in_person",
+          "who_can_apply": "individual",
+          "postcode_district": null,
+          "screening": {
+            "dbs": "unknown",
+            "references": null,
+            "interview": null,
+            "min_age": null,
+            "induction": null
+          },
+          "skills": [],
+          "eligibility": [],
+          "seasonal_window": null,
+          "next_intake": null,
+          "status": "unknown",
+          "apply_url": "https://www.simoncommunity.org.uk/contact/",
+          "url_specificity": "org_volunteer_page",
+          "id": "simon-community-street-work",
+          "stated_places": [],
+          "match": "existing",
+          "evidence": {
+            "specific_times": {
+              "url": "https://www.simoncommunity.org.uk/volunteering/",
+              "quote": "at least once every week or two"
+            },
+            "commitment": {
+              "url": "https://www.simoncommunity.org.uk/volunteering/",
+              "quote": "at least once every week or two"
+            }
+          },
+          "changes_vs_current": []
+        },
+        {
+          "title": "Minibus Driver",
+          "what_youd_do": "Drive the community minibus to support evening outreach operations.",
+          "commitment": "flexible",
+          "min_term_months": null,
+          "typical_shift_hours": null,
+          "when": [
+            "weekday_evening",
+            "weekend_evening"
+          ],
+          "specific_times": null,
+          "activity": "practical",
+          "location_type": "in_person",
+          "who_can_apply": "individual",
+          "postcode_district": null,
+          "screening": {
+            "dbs": "unknown",
+            "references": null,
+            "interview": null,
+            "min_age": null,
+            "induction": null
+          },
+          "skills": [],
+          "eligibility": [
+            "people over 25 with a clean licence"
+          ],
+          "seasonal_window": null,
+          "next_intake": null,
+          "status": "open",
+          "apply_url": "https://www.simoncommunity.org.uk/contact/",
+          "url_specificity": "org_volunteer_page",
+          "id": "simon-community-minibus-driver",
+          "stated_places": [],
+          "match": "existing",
+          "evidence": {},
+          "changes_vs_current": []
+        },
+        {
+          "id": "simon-community-skills-support",
+          "title": "Skilled Support (social media, procurement, bid writing)",
+          "what_youd_do": "Lend professional experience in social media, procurement or bid writing to the charity, in a few spare hours alongside its outreach work.",
+          "commitment": "unknown",
+          "min_term_months": null,
+          "typical_shift_hours": null,
+          "when": [
+            "flexible"
+          ],
+          "specific_times": null,
+          "activity": "admin",
+          "location_type": "in_person",
+          "who_can_apply": "individual",
+          "postcode_district": null,
+          "stated_places": [],
+          "screening": {
+            "dbs": "unknown",
+            "references": null,
+            "interview": null,
+            "min_age": null,
+            "induction": null
+          },
+          "skills": [
+            "social media",
+            "procurement",
+            "bid writing"
+          ],
+          "eligibility": [],
+          "seasonal_window": null,
+          "next_intake": null,
+          "status": "unknown",
+          "apply_url": "https://www.simoncommunity.org.uk/contact/",
+          "url_specificity": "org_volunteer_page",
+          "match": "existing",
+          "evidence": {},
+          "changes_vs_current": []
+        }
+      ],
+      "retire": []
+    },
+    {
+      "org_id": "spear",
+      "read_status": "ok",
+      "pages_read": [
+        "https://www.spearlondon.org/get-involved/be-a-volunteer/"
+      ],
+      "volunteer_url_suggestion": null,
+      "org_notes": "Page says \"We are not currently recruiting new volunteers.\" and names no roles. We hold none, so nothing to add or retire.",
+      "org_fields": {},
+      "roles": [],
+      "retire": []
+    },
+    {
+      "org_id": "spires",
+      "read_status": "ok",
+      "pages_read": [
+        "https://www.spires.org.uk/volunteer"
+      ],
+      "volunteer_url_suggestion": null,
+      "org_notes": "Both roles unchanged. Page asks for a minimum of 3 hours per month at the centre or on outreach; application is a PDF form linked from the page.",
+      "org_fields": {},
+      "roles": [
+        {
+          "id": "spires-rough-sleeper-drop-in",
+          "title": "Centre Volunteer",
+          "what_youd_do": "Help support workers at breakfast sessions by serving food and drinks, preparing meals, washing up and sorting donated items.",
+          "commitment": "flexible",
+          "min_term_months": null,
+          "typical_shift_hours": null,
+          "when": [
+            "flexible"
+          ],
+          "specific_times": null,
+          "activity": "cooking_serving",
+          "location_type": "in_person",
+          "postcode_district": null,
+          "who_can_apply": "individual",
+          "screening": {
+            "dbs": "unknown",
+            "references": null,
+            "interview": null,
+            "min_age": null,
+            "induction": null
+          },
+          "skills": [],
+          "eligibility": [],
+          "seasonal_window": null,
+          "next_intake": null,
+          "status": "open",
+          "apply_url": "https://www.spires.org.uk/volunteer",
+          "url_specificity": "org_volunteer_page",
+          "stated_places": [],
+          "match": "existing",
+          "evidence": {
+            "status": {
+              "url": "https://www.spires.org.uk/volunteer",
+              "quote": "Volunteers are needed during our breakfast sessions to provide help to our support workers."
+            },
+            "commitment": {
+              "url": "https://www.spires.org.uk/volunteer",
+              "quote": "have the freedom to choose your volunteer days and hours"
+            }
+          },
+          "changes_vs_current": []
+        },
+        {
+          "id": "spires-womens-outreach",
+          "title": "Women's Outreach",
+          "what_youd_do": "Join the women-only night outreach in the Spires vehicle, chatting with and listening to women, giving advice and handing out health and safety kits.",
+          "commitment": "flexible",
+          "min_term_months": null,
+          "typical_shift_hours": 4,
+          "when": [
+            "weekday_evening",
+            "overnight"
+          ],
+          "specific_times": "Mon, Thu, Fri nights 9:30pm-1:30am; Mon mornings 5am-8am",
+          "activity": "outreach",
+          "location_type": "in_person",
+          "postcode_district": null,
+          "who_can_apply": "individual",
+          "screening": {
+            "dbs": "unknown",
+            "references": null,
+            "interview": null,
+            "min_age": null,
+            "induction": "Health and safety training, then shadow a few shifts before going out on outreach"
+          },
+          "skills": [],
+          "eligibility": [
+            "women only"
+          ],
+          "seasonal_window": null,
+          "next_intake": null,
+          "status": "open",
+          "apply_url": "https://www.spires.org.uk/volunteer",
+          "url_specificity": "org_volunteer_page",
+          "stated_places": [
+            "Lambeth"
+          ],
+          "match": "existing",
+          "evidence": {
+            "status": {
+              "url": "https://www.spires.org.uk/volunteer",
+              "quote": "Join our team of dedicated volunteers by filling out the form below"
+            },
+            "commitment": {
+              "url": "https://www.spires.org.uk/volunteer",
+              "quote": "have the freedom to choose your volunteer days and hours"
+            },
+            "specific_times": {
+              "url": "https://www.spires.org.uk/volunteer",
+              "quote": "at 9:30pm – 1:30am & Monday mornings at 5am-8am."
+            },
+            "eligibility": {
+              "url": "https://www.spires.org.uk/volunteer",
+              "quote": "OUTREACH VOLUNTEER (WOMEN ONLY)"
+            },
+            "stated_places": {
+              "url": "https://www.spires.org.uk/volunteer",
+              "quote": "Spires outreach service is carried out in the Spires vehicle around Lambeth on Monday, Thursday and Friday nights"
+            }
+          },
+          "changes_vs_current": []
+        }
+      ],
+      "retire": []
+    },
+    {
+      "org_id": "spitalfields-crypt-trust",
+      "read_status": "read_failed",
+      "pages_read": [],
+      "volunteer_url_suggestion": null,
+      "org_notes": "Not checked: the shared WebFetch budget was exhausted (proxy 403) before any SCT page could be fetched. Existing data left untouched.",
+      "org_fields": {},
+      "roles": [],
+      "retire": []
+    },
+    {
+      "org_id": "stonewall-housing",
+      "read_status": "ok",
+      "pages_read": [
+        "https://stonewallhousing.org/volunteer-opportunities/"
+      ],
+      "volunteer_url_suggestion": null,
+      "org_notes": "Live Chat still recruiting, no closing date. The page links a role-specific sign-up form on forms.monday.com; apply_url left as the charity's own page.",
+      "org_fields": {},
+      "roles": [
+        {
+          "id": "stonewall-housing-online-support",
+          "title": "Live Chat Volunteer",
+          "what_youd_do": "Reply by typed chat from home to people visiting the website, pointing them to services and information, with a supervisor on every shift.",
+          "commitment": "flexible",
+          "min_term_months": null,
+          "typical_shift_hours": null,
+          "when": [
+            "weekday_daytime"
+          ],
+          "specific_times": "Live chat runs weekdays 14:00-17:00",
+          "activity": "advice",
+          "location_type": "remote",
+          "postcode_district": null,
+          "who_can_apply": "individual",
+          "screening": {
+            "dbs": "required_unspecified",
+            "references": null,
+            "interview": null,
+            "min_age": 18,
+            "induction": "Full training from caseworkers, a supervisor on every shift, and ongoing support from the Volunteer Coordinator"
+          },
+          "skills": [
+            "your own computer, tablet or phone",
+            "internet access for each shift"
+          ],
+          "eligibility": [
+            "People aged 18 or over, living in the UK"
+          ],
+          "seasonal_window": null,
+          "next_intake": null,
+          "status": "open",
+          "apply_url": "https://stonewallhousing.org/volunteer-opportunities/",
+          "url_specificity": "org_volunteer_page",
+          "stated_places": [],
+          "match": "existing",
+          "evidence": {
+            "status": {
+              "url": "https://stonewallhousing.org/volunteer-opportunities/",
+              "quote": "Stonewall Housing is now recruiting Live Chat volunteers – could you join us?"
+            },
+            "screening.dbs": {
+              "url": "https://stonewallhousing.org/volunteer-opportunities/",
+              "quote": "We will need to run our own DBS check for you."
+            },
+            "screening.min_age": {
+              "url": "https://stonewallhousing.org/volunteer-opportunities/",
+              "quote": "Volunteers must be 18+ and living in the UK."
+            },
+            "eligibility": {
+              "url": "https://stonewallhousing.org/volunteer-opportunities/",
+              "quote": "Volunteers must be 18+ and living in the UK."
+            },
+            "specific_times": {
+              "url": "https://stonewallhousing.org/volunteer-opportunities/",
+              "quote": "We now run it from 14:00 – 17:00 every weekday."
+            },
+            "commitment": {
+              "url": "https://stonewallhousing.org/volunteer-opportunities/",
+              "quote": "you’ll sign up for the shifts you can commit to."
+            }
+          },
+          "changes_vs_current": []
+        }
+      ],
+      "retire": []
+    },
+    {
+      "org_id": "streets-of-london",
+      "read_status": "ok",
+      "pages_read": [
+        "https://www.streetsoflondon.org.uk/get-involved/volunteer"
+      ],
+      "volunteer_url_suggestion": null,
+      "org_notes": "Still runs no volunteering of its own; page points people to other homelessness organisations via a Homeless Link search.",
+      "org_fields": {},
+      "roles": [],
+      "retire": []
+    }
+  ]
+}

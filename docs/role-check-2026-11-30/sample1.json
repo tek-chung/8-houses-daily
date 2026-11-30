@@ -1,0 +1,194 @@
+[
+ {
+  "batch": "G",
+  "org": "999-club",
+  "id": "999-club-volunteer-admin-assistant",
+  "field": "status",
+  "url": "https://999club.org/volunteer-coordinator-assistant/",
+  "quote": "kindly click on the button below to apply via our online form"
+ },
+ {
+  "batch": "H",
+  "org": "emmaus-slc",
+  "id": "emmaus-slc-retail-assistant",
+  "field": "status",
+  "url": "https://emmaus.org.uk/slc/volunteer-role/volunteer-retail-assistants/",
+  "quote": "CLOSING DATE: Ongoing"
+ },
+ {
+  "batch": "E",
+  "org": "stonewall-housing",
+  "id": "stonewall-housing-online-support",
+  "field": "status",
+  "url": "https://stonewallhousing.org/volunteer-opportunities/",
+  "quote": "Stonewall Housing is now recruiting Live Chat volunteers \u2013 could you join us?"
+ },
+ {
+  "batch": "G",
+  "org": "shelter-from-the-storm",
+  "id": "shelter-from-the-storm-breakfast-volunteer",
+  "field": "screening.min_age",
+  "url": "https://sfts.org.uk/volunteer/",
+  "quote": "Note: You must be at least 18 years old to volunteer with us"
+ },
+ {
+  "batch": "A",
+  "org": "thames-reach",
+  "id": "thames-reach-fundraising-events-volunteer",
+  "field": "status",
+  "url": "https://thames-reach.goassemble.com/opportunities/124961-fundraising-events-volunteer-2026-09-28",
+  "quote": "Saturday 10 October, King's Cross Underground Station 10:30am to 12:30pm"
+ },
+ {
+  "batch": "G",
+  "org": "c4ws-homeless-project",
+  "id": "c4ws-homeless-project-winter-shelter-floating-volunteer",
+  "field": "status",
+  "url": "https://c4wshomelessproject.org/winter-shelter-1",
+  "quote": "We welcome new volunteers, known as Floating Volunteers, who can support different shelter venues depending on availability."
+ },
+ {
+  "batch": "G",
+  "org": "evolve-housing-support",
+  "id": "evolve-housing-support-wellbeing-activities-volunteer",
+  "field": "status",
+  "url": "https://www.evolvehousing.org.uk/get-involved/volunteer-opportunities/",
+  "quote": "We\u2019re looking for volunteers to support residents in homelessness services"
+ },
+ {
+  "batch": "D",
+  "org": "emmaus",
+  "id": "emmaus-greenwich-kitchen",
+  "field": "status",
+  "url": "https://emmaus.org.uk/greenwich/volunteer-role/kitchen-volunteer/",
+  "quote": "We are looking for a volunteer who can commit one day a week for at least six months."
+ },
+ {
+  "batch": "D",
+  "org": "handson-london",
+  "id": "handson-london-community-day",
+  "field": "status",
+  "url": "https://www.handsonlondon.org.uk/community-volunteering",
+  "quote": "Select the button below to sign-up as an individual or small group."
+ },
+ {
+  "batch": "B",
+  "org": "st-mungos",
+  "id": "st-mungos-gardening",
+  "field": "screening.min_age",
+  "url": "https://www.mungos.org/volunteer_role/gardening-group-volunteer/",
+  "quote": "You must be over 18 years old to volunteer at St Mungo's."
+ },
+ {
+  "batch": "F",
+  "org": "the-passage",
+  "id": "the-passage-clothing-store-laundry",
+  "field": "screening.min_age",
+  "url": "https://passage.org.uk/volunteering/clothing-store-laundry-service-volunteer/",
+  "quote": "Applicants must be 18 years old or over"
+ },
+ {
+  "batch": "F",
+  "org": "the-passage",
+  "id": "the-passage-kitchen-support-phac",
+  "field": "screening.references",
+  "url": "https://passage.org.uk/volunteering/kitchen-support-volunteer-phac/",
+  "quote": "We will ask for personal references"
+ },
+ {
+  "batch": "G",
+  "org": "c4ws-homeless-project",
+  "id": "c4ws-homeless-project-tuesday-morning-volunteer",
+  "field": "status",
+  "url": "https://c4wshomelessproject.org/winter-shelter-1",
+  "quote": "We need 1-2 volunteer to support us on Tuesday mornings."
+ },
+ {
+  "batch": "C",
+  "org": "housing-justice",
+  "id": "housing-justice-citadel",
+  "field": "status",
+  "url": "https://simplyvolunteerlondon.uk/role/5247/22/hackney/volunteer-community-connector",
+  "quote": "We are recruiting community connector volunteers."
+ },
+ {
+  "batch": "B",
+  "org": "st-mungos",
+  "id": "st-mungos-streetlink-london-volunteer",
+  "field": "status",
+  "url": "https://www.mungos.org/get-involved/volunteer/current-volunteering-opportunities/",
+  "quote": "Closing:1/12/2026"
+ },
+ {
+  "batch": "G",
+  "org": "999-club",
+  "id": "999-club-gateway-volunteer",
+  "field": "screening.dbs",
+  "url": "https://999club.org/gateway-volunteers/",
+  "quote": "We'll provide lunch, cover any travel expenses and arrange a DBS check."
+ },
+ {
+  "batch": "A",
+  "org": "centrepoint",
+  "id": "centrepoint-helpline",
+  "field": "screening.dbs",
+  "url": "https://centrepoint.org.uk/support-us/volunteer",
+  "quote": "DBS clearance and reference checks"
+ },
+ {
+  "batch": "G",
+  "org": "999-club",
+  "id": "999-club-reception-volunteer",
+  "field": "status",
+  "url": "https://999club.org/reception-volunteers/",
+  "quote": "To apply to volunteer at the 999 Club, kindly click on the button below to apply via our online form"
+ },
+ {
+  "batch": "D",
+  "org": "groundswell",
+  "id": "groundswell-homeless-health-peer-advocate",
+  "field": "screening.dbs",
+  "url": "https://groundswell.org.uk/volunteer-opportunities/",
+  "quote": "To complete a DBS check."
+ },
+ {
+  "batch": "I",
+  "org": "kingston-churches-action-on-homelessness",
+  "id": "kingston-churches-action-on-homelessness-housing-crisis-reception",
+  "field": "status",
+  "url": "https://kcah.org.uk/volunteer-roles/housing-crisis-reception/",
+  "quote": "You will need to register as a general volunteer, then you can apply for the role from your volunteer dashboard."
+ },
+ {
+  "batch": "B",
+  "org": "st-mungos",
+  "id": "st-mungos-gardening",
+  "field": "status",
+  "url": "https://www.mungos.org/volunteer_role/gardening-group-volunteer/",
+  "quote": "Recruitment for this role may be closed earlier depending on the volume of applications we receive."
+ },
+ {
+  "batch": "C",
+  "org": "housing-justice",
+  "id": "housing-justice-host",
+  "field": "status",
+  "url": "https://housingjustice.org.uk/donate-or-get-involved/become-a-host/becoming-a-host",
+  "quote": "please register your interest, even if you are not available to start hosting immediately."
+ },
+ {
+  "batch": "G",
+  "org": "shelter-from-the-storm",
+  "id": "shelter-from-the-storm-overnight-volunteer",
+  "field": "screening.min_age",
+  "url": "https://sfts.org.uk/volunteer/",
+  "quote": "Note: You must be at least 18 years old to volunteer with us"
+ },
+ {
+  "batch": "G",
+  "org": "999-club",
+  "id": "999-club-reception-volunteer",
+  "field": "screening.dbs",
+  "url": "https://999club.org/reception-volunteers/",
+  "quote": "We\u2019ll provide lunch and travel expenses, and arrange a DBS check."
+ }
+]

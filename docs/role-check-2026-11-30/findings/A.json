@@ -1,0 +1,243 @@
+{
+  "agent": "A",
+  "checked_at": "2026-11-30",
+  "orgs": [
+    {
+      "org_id": "crisis",
+      "read_status": "partial",
+      "pages_read": [
+        "https://www.crisis.org.uk/get-involved/volunteer/"
+      ],
+      "volunteer_url_suggestion": null,
+      "org_notes": "Rosterfy feed URL (perPage=8 with filters and with[] params) refused by the fetch proxy: 'url exceeds the maximum fetchable length'. Per rule 16 all 30 roles left untouched. Maintainer: Green Fingers Lead (closed 27 Nov), Skylight Welcome and Brent admin (mid-Nov closes) still show open and need a board read.",
+      "org_fields": {},
+      "roles": [],
+      "retire": []
+    },
+    {
+      "org_id": "centrepoint",
+      "read_status": "ok",
+      "pages_read": [
+        "https://centrepoint.goassemble.com/api/opportunities/?display=grid&s=date_advertised&o=desc&limit=100&page=1&public_search=true",
+        "https://centrepoint.org.uk/support-us/volunteer",
+        "https://centrepoint.goassemble.com/opportunities/127867-central-support-volunteer-keeping-in-touch-volunteer-2026-11-09",
+        "https://centrepoint.goassemble.com/opportunities/126764-gift-in-kind-volunteer-2026-10-22"
+      ],
+      "volunteer_url_suggestion": null,
+      "org_notes": "Assemble feed: 4 public offers, 1 page. Two are London (Keeping in Touch, E1; Gift in Kind London, E1) and added as new. Gift in Kind (Manchester) and Mini Bus Driver (Bradford) are plainly outside London and omitted. No helpline offer on the board; the volunteer page still lists 'Helpline support' as a role type. Role pages render partly; no Apply button shown, only a portal login.",
+      "org_fields": {},
+      "roles": [
+        {
+          "match": "existing",
+          "id": "centrepoint-helpline",
+          "title": "Helpline Volunteer",
+          "what_youd_do": "Help with Centrepoint's helpline for young people facing homelessness; the page lists helpline support as a volunteer role but gives no further detail.",
+          "commitment": "long_term",
+          "min_term_months": 6,
+          "typical_shift_hours": null,
+          "when": ["flexible"],
+          "specific_times": null,
+          "activity": "advice",
+          "location_type": "hybrid",
+          "who_can_apply": "unknown",
+          "postcode_district": null,
+          "stated_places": [],
+          "screening": {
+            "dbs": "required_unspecified",
+            "references": true,
+            "interview": true,
+            "min_age": null,
+            "induction": "Investing in Volunteers accredited since 2024. A discussion meeting about the role before you start."
+          },
+          "skills": [],
+          "eligibility": [],
+          "seasonal_window": null,
+          "next_intake": null,
+          "status": "closed",
+          "apply_url": "https://centrepoint.org.uk/support-us/volunteer",
+          "url_specificity": "org_volunteer_page",
+          "evidence": {
+            "commitment": {"url": "https://centrepoint.org.uk/support-us/volunteer", "quote": "We ask you for a minimum of six months commitment."},
+            "screening.dbs": {"url": "https://centrepoint.org.uk/support-us/volunteer", "quote": "DBS clearance and reference checks"},
+            "screening.references": {"url": "https://centrepoint.org.uk/support-us/volunteer", "quote": "DBS clearance and reference checks"}
+          },
+          "changes_vs_current": []
+        },
+        {
+          "match": "new",
+          "id": "centrepoint-keeping-in-touch-volunteer",
+          "title": "Central Support Volunteer (Keeping in Touch)",
+          "what_youd_do": "Phone, text or email young people who have left Centrepoint to see how they are getting on with work or study, log what they say and flag anyone who needs more help.",
+          "commitment": "unknown",
+          "min_term_months": null,
+          "typical_shift_hours": null,
+          "when": ["flexible"],
+          "specific_times": null,
+          "activity": "admin",
+          "location_type": "in_person",
+          "who_can_apply": "unknown",
+          "postcode_district": "E1",
+          "stated_places": ["London"],
+          "screening": {
+            "dbs": "unknown",
+            "references": null,
+            "interview": null,
+            "min_age": null,
+            "induction": "Structured induction and training"
+          },
+          "skills": ["Numeracy", "Literacy", "IT skills"],
+          "eligibility": [],
+          "seasonal_window": null,
+          "next_intake": null,
+          "status": "unknown",
+          "apply_url": "https://centrepoint.goassemble.com/opportunities/127867-central-support-volunteer-keeping-in-touch-volunteer-2026-11-09",
+          "url_specificity": "role",
+          "evidence": {
+            "stated_places": {"url": "https://centrepoint.goassemble.com/api/opportunities/?display=grid&s=date_advertised&o=desc&limit=100&page=1&public_search=true", "quote": "Whitechapel High Street, London, E1 7PE, United Kingdom"}
+          },
+          "changes_vs_current": []
+        },
+        {
+          "match": "new",
+          "id": "centrepoint-gift-in-kind-volunteer-london",
+          "title": "Gift in Kind Volunteer (London)",
+          "what_youd_do": "Sort, label and pack donated goods such as clothes and household items at the Whitechapel hub, wrap Christmas presents for young people and sometimes help deliver them.",
+          "commitment": "unknown",
+          "min_term_months": null,
+          "typical_shift_hours": null,
+          "when": ["flexible"],
+          "specific_times": null,
+          "activity": "shop_warehouse",
+          "location_type": "in_person",
+          "who_can_apply": "unknown",
+          "postcode_district": "E1",
+          "stated_places": ["London"],
+          "screening": {
+            "dbs": "unknown",
+            "references": null,
+            "interview": null,
+            "min_age": null,
+            "induction": "Online information session, then an induction on process and health and safety"
+          },
+          "skills": [],
+          "eligibility": [],
+          "seasonal_window": null,
+          "next_intake": null,
+          "status": "open",
+          "apply_url": "https://centrepoint.goassemble.com/opportunities/126764-gift-in-kind-volunteer-2026-10-22",
+          "url_specificity": "role",
+          "evidence": {
+            "status": {"url": "https://centrepoint.goassemble.com/opportunities/126764-gift-in-kind-volunteer-2026-10-22", "quote": "We have sorting sessions planned and will be putting a call to action out to GiK volunteers very soon!"},
+            "stated_places": {"url": "https://centrepoint.goassemble.com/opportunities/126764-gift-in-kind-volunteer-2026-10-22", "quote": "This role is based in London where we have one of our Gift in Kind hubs."}
+          },
+          "changes_vs_current": []
+        }
+      ],
+      "retire": []
+    },
+    {
+      "org_id": "thames-reach",
+      "read_status": "ok",
+      "pages_read": [
+        "https://thames-reach.goassemble.com/api/opportunities/?display=grid&s=date_advertised&o=desc&limit=100&page=1&public_search=true",
+        "https://thamesreach.org.uk/support-us/volunteer/",
+        "https://thames-reach.goassemble.com/opportunities/122191-volunteer-hounslow-reach-2026-08-19",
+        "https://thames-reach.goassemble.com/opportunities/122219-data-and-it-support-volunteer-lambeth-outreach-2026-08-19",
+        "https://thames-reach.goassemble.com/opportunities/124961-fundraising-events-volunteer-2026-09-28"
+      ],
+      "volunteer_url_suggestion": null,
+      "org_notes": "Assemble feed: 3 public offers, 1 page, all already held; nothing new. Hounslow and Lambeth role pages render only partly (no details, portal login only), so facts come from the feed. Fundraising Events offer is still listed (ends 2027-03-28) but its only dates were 9-10 October, so it stays closed.",
+      "org_fields": {},
+      "roles": [
+        {
+          "match": "existing",
+          "id": "thames-reach-hounslow-reach-volunteer",
+          "title": "Volunteer - Hounslow Reach",
+          "what_youd_do": "Make welfare phone calls to people in Hounslow, look up local support services for them and join colleagues on home or community visits, writing up contact notes.",
+          "commitment": "unknown",
+          "min_term_months": null,
+          "typical_shift_hours": null,
+          "when": ["flexible"],
+          "specific_times": null,
+          "activity": "advice",
+          "location_type": "in_person",
+          "who_can_apply": "unknown",
+          "postcode_district": "TW3",
+          "stated_places": ["Hounslow"],
+          "screening": {"dbs": "unknown", "references": null, "interview": null, "min_age": 18, "induction": null},
+          "skills": ["Listening and empathy", "Respect for confidentiality"],
+          "eligibility": [],
+          "seasonal_window": null,
+          "next_intake": null,
+          "status": "open",
+          "apply_url": "https://thamesreach.org.uk/support-us/volunteer/",
+          "url_specificity": "org_volunteer_page",
+          "evidence": {
+            "stated_places": {"url": "https://thames-reach.goassemble.com/opportunities/122191-volunteer-hounslow-reach-2026-08-19", "quote": "The volunteer role will provide additional support and welfare services for people we support in the Borough of Hounslow."}
+          },
+          "changes_vs_current": []
+        },
+        {
+          "match": "existing",
+          "id": "thames-reach-data-it-support-lambeth",
+          "title": "Data and IT Support Volunteer (Lambeth Outreach)",
+          "what_youd_do": "Update and tidy the staff Team Handbook on SharePoint, check spreadsheets and data tools, and occasionally shadow an early morning outreach shift.",
+          "commitment": "unknown",
+          "min_term_months": null,
+          "typical_shift_hours": null,
+          "when": ["flexible"],
+          "specific_times": null,
+          "activity": "admin",
+          "location_type": "in_person",
+          "who_can_apply": "unknown",
+          "postcode_district": "SW9",
+          "stated_places": ["Lambeth Outreach"],
+          "screening": {"dbs": "unknown", "references": null, "interview": null, "min_age": 18, "induction": null},
+          "skills": ["Confidence using Excel", "Attention to detail"],
+          "eligibility": [],
+          "seasonal_window": null,
+          "next_intake": null,
+          "status": "open",
+          "apply_url": "https://thamesreach.org.uk/support-us/volunteer/",
+          "url_specificity": "org_volunteer_page",
+          "evidence": {
+            "stated_places": {"url": "https://thames-reach.goassemble.com/api/opportunities/?display=grid&s=date_advertised&o=desc&limit=100&page=1&public_search=true", "quote": "Data and IT Support Volunteer (Lambeth Outreach)"}
+          },
+          "changes_vs_current": []
+        },
+        {
+          "match": "existing",
+          "id": "thames-reach-fundraising-events-volunteer",
+          "title": "Fundraising Events Volunteer",
+          "what_youd_do": "Help at Thames Reach awareness and fundraising stands around World Homelessness Day, taking bucket collections in Camberwell and King's Cross.",
+          "commitment": "one_off",
+          "min_term_months": null,
+          "typical_shift_hours": null,
+          "when": ["weekday_daytime", "weekend_daytime"],
+          "specific_times": "Fri 9 October (Camberwell) and Sat 10 October (King's Cross)",
+          "activity": "fundraising",
+          "location_type": "in_person",
+          "who_can_apply": "unknown",
+          "postcode_district": null,
+          "stated_places": ["Camberwell", "King's Cross"],
+          "screening": {"dbs": "unknown", "references": null, "interview": null, "min_age": 18, "induction": null},
+          "skills": [],
+          "eligibility": [],
+          "seasonal_window": null,
+          "next_intake": null,
+          "status": "closed",
+          "apply_url": "https://thamesreach.org.uk/support-us/volunteer/",
+          "url_specificity": "org_volunteer_page",
+          "evidence": {
+            "status": {"url": "https://thames-reach.goassemble.com/opportunities/124961-fundraising-events-volunteer-2026-09-28", "quote": "Saturday 10 October, King's Cross Underground Station 10:30am to 12:30pm"},
+            "specific_times": {"url": "https://thames-reach.goassemble.com/opportunities/124961-fundraising-events-volunteer-2026-09-28", "quote": "Friday 9 October in Camberwell, Morrisons"},
+            "commitment": {"url": "https://thames-reach.goassemble.com/opportunities/124961-fundraising-events-volunteer-2026-09-28", "quote": "Shift 1: 10:00am to 1:00pm Shift 2: 1:00pm to 4:00pm"},
+            "stated_places": {"url": "https://thames-reach.goassemble.com/opportunities/124961-fundraising-events-volunteer-2026-09-28", "quote": "Saturday 10 October, King's Cross Underground Station 10:30am to 12:30pm"}
+          },
+          "changes_vs_current": []
+        }
+      ],
+      "retire": []
+    }
+  ]
+}

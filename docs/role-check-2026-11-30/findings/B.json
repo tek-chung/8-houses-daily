@@ -1,0 +1,598 @@
+{
+ "agent": "B",
+ "checked_at": "2026-11-30",
+ "orgs": [
+  {
+   "org_id": "shelter",
+   "read_status": "partial",
+   "pages_read": [
+    "https://england.shelter.org.uk/support_us/volunteer",
+    "https://app.betterimpact.com/PublicEnterprise/EnterpriseSearch?EnterpriseGuid=3649308b-8a14-4513-8a59-a4087e2a2ee8&SearchType=SuitabilityClassification&SearchId=3526"
+   ],
+   "volunteer_url_suggestion": null,
+   "org_notes": "London board search read in full (50 offers: 1 Walk for Home, ~24 shops, ~24 shop supervisor posts, van mate). Detail pages not read: WebFetch budget ran out. St Albans Shop is in the London filter but not London. 'Crouch End/Plumstead Community Shop' supervisor titles end in 'Shop' and would match the shop collapse regex.",
+   "org_fields": {},
+   "roles": [
+    {
+     "match": "existing",
+     "id": "shelter-shop-volunteer",
+     "title": "Community Shop Volunteer",
+     "what_youd_do": "Serve customers, sort donated stock, dress the shop window or help collect donations, in one of Shelter's community shops across London.",
+     "commitment": "flexible",
+     "min_term_months": null,
+     "typical_shift_hours": null,
+     "when": [
+      "flexible"
+     ],
+     "specific_times": "From an hour a week upwards; many give a morning or afternoon",
+     "activity": "shop_warehouse",
+     "location_type": "in_person",
+     "postcode_district": null,
+     "who_can_apply": "individual",
+     "screening": {
+      "dbs": "none",
+      "references": null,
+      "interview": null,
+      "min_age": 14,
+      "induction": "Training, induction and ongoing support from your Shop Manager; out-of-pocket expenses refunded."
+     },
+     "skills": [],
+     "eligibility": [
+      "People aged 14 or over, with a parent or carer's consent under 18",
+      "People based in England, Scotland or Wales"
+     ],
+     "seasonal_window": null,
+     "next_intake": null,
+     "status": "open",
+     "apply_url": "https://app.betterimpact.com/PublicEnterprise/3649308b-8a14-4513-8a59-a4087e2a2ee8",
+     "url_specificity": "role",
+     "stated_places": [],
+     "evidence": {
+      "screening.min_age": {
+       "url": "https://england.shelter.org.uk/support_us/volunteer",
+       "quote": "Within our shops, we’re able to accept volunteers from 14 years old with consent from a parent or carer."
+      },
+      "eligibility": {
+       "url": "https://england.shelter.org.uk/support_us/volunteer",
+       "quote": "All our opportunities require volunteers to be based in England, Scotland or Wales."
+      }
+     },
+     "changes_vs_current": []
+    },
+    {
+     "match": "existing",
+     "id": "shelter-shop-supervisor",
+     "title": "Shop Volunteer Supervisor",
+     "what_youd_do": "Help run one of the shops — supporting the other volunteers, working the till systems, being the person people ask. No shop experience needed.",
+     "commitment": "flexible",
+     "min_term_months": null,
+     "typical_shift_hours": null,
+     "when": [
+      "flexible"
+     ],
+     "specific_times": null,
+     "activity": "shop_warehouse",
+     "location_type": "in_person",
+     "postcode_district": null,
+     "who_can_apply": "individual",
+     "screening": {
+      "dbs": "basic",
+      "references": null,
+      "interview": true,
+      "min_age": null,
+      "induction": "Learning, a full induction and an on-the-job induction before starting; out-of-pocket expenses paid."
+     },
+     "skills": [],
+     "eligibility": [
+      "People based in England, Scotland or Wales"
+     ],
+     "seasonal_window": null,
+     "next_intake": null,
+     "status": "open",
+     "apply_url": "https://app.betterimpact.com/PublicEnterprise/3649308b-8a14-4513-8a59-a4087e2a2ee8",
+     "url_specificity": "role",
+     "stated_places": [
+      "East Sheen",
+      "Streatham"
+     ],
+     "evidence": {
+      "stated_places": {
+       "url": "https://app.betterimpact.com/PublicEnterprise/EnterpriseSearch?EnterpriseGuid=3649308b-8a14-4513-8a59-a4087e2a2ee8&SearchType=SuitabilityClassification&SearchId=3526",
+       "quote": "Retail Volunteer Supervisor - East Sheen"
+      },
+      "eligibility": {
+       "url": "https://england.shelter.org.uk/support_us/volunteer",
+       "quote": "All our opportunities require volunteers to be based in England, Scotland or Wales."
+      }
+     },
+     "changes_vs_current": []
+    },
+    {
+     "match": "existing",
+     "id": "shelter-van-drivers-mate",
+     "title": "Volunteer Van Driver's Mate",
+     "what_youd_do": "Ride with a Shelter van driver around south London, collecting donated stock and furniture and delivering it between shops and pick-ups.",
+     "commitment": "flexible",
+     "min_term_months": null,
+     "typical_shift_hours": null,
+     "when": [
+      "weekday_daytime"
+     ],
+     "specific_times": "Any time Monday-Friday, 10am-6pm",
+     "activity": "shop_warehouse",
+     "location_type": "in_person",
+     "who_can_apply": "individual",
+     "postcode_district": null,
+     "stated_places": [
+      "South London"
+     ],
+     "screening": {
+      "dbs": "basic",
+      "references": null,
+      "interview": null,
+      "min_age": null,
+      "induction": "Training, induction and ongoing support from your Shop Manager; out-of-pocket expenses refunded."
+     },
+     "skills": [],
+     "eligibility": [
+      "Must be able to lift heavy items of furniture"
+     ],
+     "seasonal_window": null,
+     "next_intake": null,
+     "status": "open",
+     "apply_url": "https://app.betterimpact.com/PublicEnterprise/EnterpriseGvi?enterpriseGuid=3649308b-8a14-4513-8a59-a4087e2a2ee8&gviGuid=b1fed740-bf07-421c-b57c-aca4443997b4",
+     "url_specificity": "role",
+     "evidence": {},
+     "changes_vs_current": []
+    },
+    {
+     "match": "existing",
+     "id": "shelter-walk-for-home-marshal-2026",
+     "title": "Cheering at Walk for Home (London, 2026)",
+     "what_youd_do": "Marshal and cheer on Shelter's fundraising walkers at an evening event at Leake Street Arches, keeping spirits high for them on the route.",
+     "commitment": "one_off",
+     "min_term_months": null,
+     "typical_shift_hours": 6.5,
+     "when": [
+      "weekday_evening"
+     ],
+     "specific_times": "Tuesday 8 December 2026, 4pm-10:30pm",
+     "activity": "fundraising",
+     "location_type": "in_person",
+     "who_can_apply": "individual",
+     "postcode_district": "SE1",
+     "stated_places": [
+      "London"
+     ],
+     "screening": {
+      "dbs": "unknown",
+      "references": null,
+      "interview": null,
+      "min_age": null,
+      "induction": null
+     },
+     "skills": [],
+     "eligibility": [],
+     "seasonal_window": null,
+     "next_intake": "2026-12-08",
+     "status": "open",
+     "apply_url": "https://app.betterimpact.com/PublicEnterprise/EnterpriseGvi?enterpriseGuid=3649308b-8a14-4513-8a59-a4087e2a2ee8&gviGuid=f0d5924e-d33a-4bdf-ab27-e37a377d121e",
+     "url_specificity": "role",
+     "evidence": {},
+     "changes_vs_current": [
+      "title: board now lists 'Cheering at Walk for Home (London, 2026)' (was 'Marshalling and Cheering at ...')",
+      "apply_url: now the offer's own board page (gviGuid f0d5924e) instead of the general volunteer page, url_specificity role",
+      "detail page NOT read (fetch budget ran out): date 8 Dec 2026, times, SE1 and the 'marshal' wording in what_youd_do were not re-confirmed"
+     ]
+    }
+   ],
+   "retire": [
+    {
+     "id": "shelter-winter-bucket-collection",
+     "basis": "not_on_board",
+     "reason": "gviGuid 09564b8a is not among the 50 offers on the London board search on 30 Nov 2026"
+    },
+    {
+     "id": "shelter-lived-experience-coordination",
+     "basis": "not_on_board",
+     "reason": "gviGuid 7e531ffc is not among the 50 offers on the London board search on 30 Nov 2026"
+    }
+   ]
+  },
+  {
+   "org_id": "st-mungos",
+   "read_status": "partial",
+   "pages_read": [
+    "https://www.mungos.org/wp-json/wp/v2/volunteer_role?per_page=100&page=1",
+    "https://www.mungos.org/get-involved/volunteer/current-volunteering-opportunities/",
+    "https://www.mungos.org/volunteer_role/outreach-volunteer/",
+    "https://www.mungos.org/volunteer_role/streetlink-london-volunteer/",
+    "https://www.mungos.org/volunteer_role/first-response-volunteer/",
+    "https://www.mungos.org/volunteer_role/gardening-group-volunteer/"
+   ],
+   "volunteer_url_suggestion": null,
+   "org_notes": "Feed (10 roles) and listing read in full. Budget ran out before workshop/digital/creative/HF peer/Roma/cooking pages. Every listed role closes 01/12/2026 (tomorrow). Creative Activities now shows 01/12, not 25/11. Women's Group, Enhanced First Response (Bristol) and Hub Support (Bournemouth) omitted as not London. Farringdon is not a known site place.",
+   "org_fields": {},
+   "roles": [
+    {
+     "match": "existing",
+     "title": "Construction Workshop Assistant Volunteer",
+     "what_youd_do": "Support clients in a hands-on building and plumbing workshop, helping keep the space safe and orderly so they can learn.",
+     "commitment": "long_term",
+     "min_term_months": 6,
+     "typical_shift_hours": 6,
+     "when": [
+      "weekday_daytime"
+     ],
+     "specific_times": "Mon-Fri 9:30am-3:30pm, 2 days per week",
+     "activity": "practical",
+     "location_type": "in_person",
+     "who_can_apply": "individual",
+     "postcode_district": null,
+     "screening": {
+      "dbs": "required_unspecified",
+      "references": true,
+      "interview": true,
+      "min_age": 18,
+      "induction": null
+     },
+     "skills": [],
+     "eligibility": [],
+     "seasonal_window": null,
+     "next_intake": null,
+     "status": "open",
+     "apply_url": "https://www.mungos.org/volunteer_role/workshop-assistant-volunteer/",
+     "url_specificity": "role",
+     "id": "st-mungos-workshop-assistant-volunteer",
+     "stated_places": [
+      "Hammersmith and Fulham",
+      "Hackney"
+     ],
+     "evidence": {
+      "stated_places": {
+       "url": "https://www.mungos.org/get-involved/volunteer/current-volunteering-opportunities/",
+       "quote": "Location:Hammersmith and Fulham, Hackney"
+      }
+     },
+     "changes_vs_current": []
+    },
+    {
+     "match": "existing",
+     "title": "Digital Learning Designer Volunteer",
+     "what_youd_do": "Design online learning materials and build digital training tools to give clients better access to education.",
+     "commitment": "long_term",
+     "min_term_months": 6,
+     "typical_shift_hours": 6,
+     "when": [
+      "weekday_daytime"
+     ],
+     "specific_times": "Monday-Friday, 10am-4pm, minimum 1 day per week",
+     "activity": "teaching",
+     "location_type": "in_person",
+     "who_can_apply": "individual",
+     "postcode_district": null,
+     "screening": {
+      "dbs": "required_unspecified",
+      "references": true,
+      "interview": true,
+      "min_age": 18,
+      "induction": null
+     },
+     "skills": [
+      "Learning design",
+      "Creativity",
+      "IT skills"
+     ],
+     "eligibility": [],
+     "seasonal_window": null,
+     "next_intake": null,
+     "status": "open",
+     "apply_url": "https://www.mungos.org/volunteer_role/digital-skills-volunteer/",
+     "url_specificity": "role",
+     "id": "st-mungos-digital-skills-volunteer",
+     "stated_places": [
+      "Islington"
+     ],
+     "evidence": {
+      "stated_places": {
+       "url": "https://www.mungos.org/get-involved/volunteer/current-volunteering-opportunities/",
+       "quote": "Location:Islington"
+      }
+     },
+     "changes_vs_current": [
+      "title: now 'Digital Learning Designer Volunteer' (feed and listing); role page not re-read"
+     ]
+    },
+    {
+     "match": "existing",
+     "min_term_months": 6,
+     "typical_shift_hours": null,
+     "postcode_district": null,
+     "stated_places": [
+      "Westminster"
+     ],
+     "skills": [],
+     "eligibility": [],
+     "seasonal_window": null,
+     "next_intake": null,
+     "id": "st-mungos-creative-activities-volunteer",
+     "title": "Creative Activities Volunteer",
+     "what_youd_do": "Run arts and creative sessions with clients at a Westminster service, helping people express themselves and grow in confidence.",
+     "commitment": "weekly",
+     "when": [
+      "weekday_daytime"
+     ],
+     "specific_times": "Mon-Fri 9am-5pm, 1-2 hours per week (afternoon preferred)",
+     "activity": "teaching",
+     "location_type": "in_person",
+     "who_can_apply": "unknown",
+     "screening": {
+      "dbs": "required_unspecified",
+      "references": true,
+      "interview": null,
+      "min_age": 18,
+      "induction": null
+     },
+     "status": "open",
+     "apply_url": "https://www.mungos.org/volunteer_role/creative-activities-volunteer/",
+     "url_specificity": "role",
+     "evidence": {
+      "stated_places": {
+       "url": "https://www.mungos.org/get-involved/volunteer/current-volunteering-opportunities/",
+       "quote": "Location:Westminster"
+      }
+     },
+     "changes_vs_current": []
+    },
+    {
+     "match": "existing",
+     "id": "st-mungos-outreach-westminster",
+     "title": "Outreach Volunteer",
+     "what_youd_do": "Assist outreach workers on their shifts, adding capacity so the team can reach more people sleeping rough, including people referred through StreetLink.",
+     "commitment": "long_term",
+     "min_term_months": 6,
+     "typical_shift_hours": null,
+     "when": [
+      "weekday_daytime",
+      "weekday_evening",
+      "overnight"
+     ],
+     "specific_times": null,
+     "activity": "outreach",
+     "location_type": "in_person",
+     "postcode_district": null,
+     "who_can_apply": "individual",
+     "screening": {
+      "dbs": "required_unspecified",
+      "references": true,
+      "interview": true,
+      "min_age": 18,
+      "induction": null
+     },
+     "skills": [],
+     "eligibility": [],
+     "seasonal_window": null,
+     "next_intake": null,
+     "status": "open",
+     "apply_url": "https://www.mungos.org/volunteer_role/outreach-volunteer/",
+     "url_specificity": "role",
+     "stated_places": [
+      "Bournemouth",
+      "Ealing",
+      "Reading",
+      "Tower Hamlets",
+      "Southwark"
+     ],
+     "evidence": {
+      "stated_places": {
+       "url": "https://www.mungos.org/get-involved/volunteer/current-volunteering-opportunities/",
+       "quote": "Location:Bournemouth, Ealing Reading, Tower Hamlets, Southwark"
+      },
+      "commitment": {
+       "url": "https://www.mungos.org/volunteer_role/outreach-volunteer/",
+       "quote": "All of our roles require a 6 month commitment."
+      }
+     },
+     "changes_vs_current": [
+      "stated_places: Ealing, Tower Hamlets and Southwark added, so this is now a London role",
+      "specific_times: set null; page now gives per-place shifts (Ealing Wed/Fri 5-8am; Tower Hamlets Sun-Fri 5-9am or 9pm-2am; Southwark Mon 10pm-2am / Wed 6-9am fortnightly) but no verbatim quote was captured",
+      "when: weekday_daytime, weekday_evening, overnight (early-morning and late-night shifts)"
+     ]
+    },
+    {
+     "match": "existing",
+     "id": "st-mungos-first-response",
+     "title": "First Response Volunteer",
+     "what_youd_do": "Help track down people reported as sleeping rough so outreach workers can spend their time supporting them; not client-facing, so it suits newcomers to the sector.",
+     "commitment": "monthly",
+     "min_term_months": 6,
+     "typical_shift_hours": 4,
+     "when": [
+      "weekday_evening",
+      "weekend_evening",
+      "weekend_daytime"
+     ],
+     "specific_times": "Westminster: Tue/Thu/Sun 8pm-12am, Sat 6-10am; 1 shift a month",
+     "activity": "outreach",
+     "location_type": "in_person",
+     "postcode_district": null,
+     "who_can_apply": "individual",
+     "screening": {
+      "dbs": "required_unspecified",
+      "references": true,
+      "interview": true,
+      "min_age": 18,
+      "induction": null
+     },
+     "skills": [],
+     "eligibility": [],
+     "seasonal_window": null,
+     "next_intake": null,
+     "status": "open",
+     "apply_url": "https://www.mungos.org/volunteer_role/first-response-volunteer/",
+     "url_specificity": "role",
+     "stated_places": [
+      "Bournemouth",
+      "Reading",
+      "Oxford",
+      "Westminster"
+     ],
+     "evidence": {
+      "commitment": {
+       "url": "https://www.mungos.org/volunteer_role/first-response-volunteer/",
+       "quote": "This role requires a 6 month commitment."
+      },
+      "screening.min_age": {
+       "url": "https://www.mungos.org/volunteer_role/first-response-volunteer/",
+       "quote": "You must be over 18 years old to volunteer at St Mungo's."
+      },
+      "stated_places": {
+       "url": "https://www.mungos.org/get-involved/volunteer/current-volunteering-opportunities/",
+       "quote": "Location:Bournemouth, Reading, Oxford, Westminster"
+      }
+     },
+     "changes_vs_current": []
+    },
+    {
+     "match": "existing",
+     "id": "st-mungos-gardening",
+     "title": "Gardening Group Volunteer",
+     "what_youd_do": "Lead gardening sessions with clients at a St Mungo's service, letting each person learn at their own speed, and tend the outdoor space there.",
+     "commitment": "long_term",
+     "min_term_months": 6,
+     "typical_shift_hours": null,
+     "when": [
+      "weekday_daytime"
+     ],
+     "specific_times": "Mon-Fri 10am-5pm; flexible with days and hours",
+     "activity": "practical",
+     "location_type": "in_person",
+     "postcode_district": null,
+     "who_can_apply": "individual",
+     "screening": {
+      "dbs": "required_unspecified",
+      "references": true,
+      "interview": true,
+      "min_age": 18,
+      "induction": null
+     },
+     "skills": [
+      "gardening"
+     ],
+     "eligibility": [],
+     "seasonal_window": null,
+     "next_intake": null,
+     "status": "open",
+     "apply_url": "https://www.mungos.org/volunteer_role/gardening-group-volunteer/",
+     "url_specificity": "role",
+     "stated_places": [
+      "Haringey"
+     ],
+     "evidence": {
+      "commitment": {
+       "url": "https://www.mungos.org/volunteer_role/gardening-group-volunteer/",
+       "quote": "This role requires a 6 month commitment."
+      },
+      "specific_times": {
+       "url": "https://www.mungos.org/volunteer_role/gardening-group-volunteer/",
+       "quote": "Monday-Friday from 10-5pm, we are flexible with days and hours."
+      },
+      "screening.min_age": {
+       "url": "https://www.mungos.org/volunteer_role/gardening-group-volunteer/",
+       "quote": "You must be over 18 years old to volunteer at St Mungo's."
+      },
+      "screening.dbs": {
+       "url": "https://www.mungos.org/volunteer_role/gardening-group-volunteer/",
+       "quote": "A DBS check will be carried out for this role as it is a client-facing role."
+      },
+      "screening.references": {
+       "url": "https://www.mungos.org/volunteer_role/gardening-group-volunteer/",
+       "quote": "Both referees must have known you for three months or more."
+      },
+      "status": {
+       "url": "https://www.mungos.org/volunteer_role/gardening-group-volunteer/",
+       "quote": "Recruitment for this role may be closed earlier depending on the volume of applications we receive."
+      },
+      "stated_places": {
+       "url": "https://www.mungos.org/get-involved/volunteer/current-volunteering-opportunities/",
+       "quote": "Location:Haringey"
+      }
+     },
+     "changes_vs_current": [
+      "stated_places: Haringey only (Brent and Camden gone)",
+      "eligibility: 'Camden placement is women only' removed (Camden no longer offered)",
+      "specific_times: Mon-Fri 10am-5pm, flexible days/hours (Brent 4 hrs/week gone)",
+      "commitment: weekly -> long_term, min_term_months 6"
+     ]
+    },
+    {
+     "match": "new",
+     "id": "st-mungos-streetlink-london-volunteer",
+     "title": "StreetLink London Volunteer",
+     "what_youd_do": "Take calls on the StreetLink London phone line, working from St Mungo's head office in Farringdon.",
+     "commitment": "unknown",
+     "min_term_months": 6,
+     "typical_shift_hours": null,
+     "when": [
+      "weekday_daytime",
+      "weekday_evening"
+     ],
+     "specific_times": null,
+     "activity": "advice",
+     "location_type": "in_person",
+     "who_can_apply": "unknown",
+     "postcode_district": null,
+     "stated_places": [
+      "Farringdon"
+     ],
+     "screening": {
+      "dbs": "unknown",
+      "references": null,
+      "interview": null,
+      "min_age": null,
+      "induction": "Short introduction call, then a group training session at head office"
+     },
+     "skills": [],
+     "eligibility": [],
+     "seasonal_window": null,
+     "next_intake": null,
+     "status": "open",
+     "apply_url": "https://www.mungos.org/volunteer_role/streetlink-london-volunteer/",
+     "url_specificity": "role",
+     "evidence": {
+      "status": {
+       "url": "https://www.mungos.org/get-involved/volunteer/current-volunteering-opportunities/",
+       "quote": "Closing:1/12/2026"
+      },
+      "stated_places": {
+       "url": "https://www.mungos.org/volunteer_role/streetlink-london-volunteer/",
+       "quote": "You will volunteer from St Mungo's Head Office, 8 – 10 Warner Street, Farringdon."
+      }
+     },
+     "changes_vs_current": []
+    }
+   ],
+   "retire": [
+    {
+     "id": "st-mungos-roma-casework-volunteer",
+     "basis": "not_on_board",
+     "reason": "Not in the WordPress volunteer_role feed (10 roles) nor on the current opportunities listing on 30 Nov 2026; own page not fetched (budget)"
+    },
+    {
+     "id": "st-mungos-cooking-group-volunteer",
+     "basis": "not_on_board",
+     "reason": "Not in the WordPress volunteer_role feed nor on the current opportunities listing on 30 Nov 2026; own page not fetched (budget)"
+    },
+    {
+     "id": "st-mungos-housing-first-peer-volunteer",
+     "basis": "not_on_board",
+     "reason": "Dropped from the WordPress feed; the listing still shows it with a passed closing date (25/11/2026)",
+     "evidence": {
+      "url": "https://www.mungos.org/get-involved/volunteer/current-volunteering-opportunities/",
+      "quote": "Closing:25/11/2026"
+     }
+    }
+   ]
+  }
+ ]
+}

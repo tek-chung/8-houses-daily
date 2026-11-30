@@ -37,63 +37,6 @@
   },
   "opportunities": [
     {
-      "title": "Roma Casework Volunteer",
-      "what_youd_do": "Interpret for clients, assist with completing referrals, and help coordinate casework activities to improve access to support services.",
-      "commitment": "long_term",
-      "min_term_months": 3,
-      "typical_shift_hours": 6,
-      "when": [
-        "weekday_daytime"
-      ],
-      "specific_times": "Mon-Thu, 10am-4pm, 1 day per week",
-      "activity": "advice",
-      "location_type": "in_person",
-      "who_can_apply": "individual",
-      "postcode_district": null,
-      "screening": {
-        "dbs": "required_unspecified",
-        "references": true,
-        "interview": true,
-        "min_age": 18,
-        "induction": null
-      },
-      "skills": [
-        "Romanian language",
-        "Roma language",
-        "Communication",
-        "Empathy"
-      ],
-      "eligibility": [],
-      "seasonal_window": null,
-      "next_intake": null,
-      "status": "open",
-      "apply_url": "https://www.mungos.org/volunteer_role/roma-casework-volunteer/",
-      "url_specificity": "role",
-      "id": "st-mungos-roma-casework-volunteer",
-      "org_id": "st-mungos",
-      "coords": null,
-      "provenance": {
-        "extracted_at": "2026-10-17T22:08:14+00:00",
-        "method": "llm",
-        "reviewed_by_human": true,
-        "confidence": 1.0,
-        "source_url": "https://www.mungos.org/volunteer_role/roma-casework-volunteer/",
-        "verified_fields": [
-          "status",
-          "screening.dbs",
-          "screening.references",
-          "screening.interview",
-          "screening.min_age",
-          "specific_times",
-          "commitment"
-        ],
-        "unsupported_fields": []
-      },
-      "stated_places": [
-        "London"
-      ]
-    },
-    {
       "title": "Construction Workshop Assistant Volunteer",
       "what_youd_do": "Support clients in a hands-on building and plumbing workshop, helping keep the space safe and orderly so they can learn.",
       "commitment": "long_term",
@@ -147,7 +90,7 @@
       ]
     },
     {
-      "title": "Digital Learning Volunteer",
+      "title": "Digital Learning Designer Volunteer",
       "what_youd_do": "Design online learning materials and build digital training tools to give clients better access to education.",
       "commitment": "long_term",
       "min_term_months": 6,
@@ -182,25 +125,68 @@
       "org_id": "st-mungos",
       "coords": null,
       "provenance": {
-        "extracted_at": "2026-10-17T22:08:14+00:00",
+        "extracted_at": "2026-11-30T09:33:19+00:00",
         "method": "llm",
         "reviewed_by_human": true,
-        "confidence": 1.0,
+        "confidence": 0.0,
         "source_url": "https://www.mungos.org/volunteer_role/digital-skills-volunteer/",
-        "verified_fields": [
-          "status",
-          "screening.dbs",
-          "screening.references",
-          "screening.interview",
-          "screening.min_age",
-          "specific_times",
-          "commitment"
-        ],
+        "verified_fields": [],
         "unsupported_fields": []
       },
       "stated_places": [
         "Islington"
       ]
+    },
+    {
+      "min_term_months": 6,
+      "typical_shift_hours": null,
+      "postcode_district": null,
+      "stated_places": [
+        "Westminster"
+      ],
+      "skills": [],
+      "eligibility": [],
+      "seasonal_window": null,
+      "next_intake": null,
+      "id": "st-mungos-creative-activities-volunteer",
+      "title": "Creative Activities Volunteer",
+      "what_youd_do": "Run arts and creative sessions with clients at a Westminster service, helping people express themselves and grow in confidence.",
+      "commitment": "weekly",
+      "when": [
+        "weekday_daytime"
+      ],
+      "specific_times": "Mon-Fri 9am-5pm, 1-2 hours per week (afternoon preferred)",
+      "activity": "teaching",
+      "location_type": "in_person",
+      "who_can_apply": "unknown",
+      "screening": {
+        "dbs": "required_unspecified",
+        "references": true,
+        "interview": null,
+        "min_age": 18,
+        "induction": null
+      },
+      "status": "open",
+      "apply_url": "https://www.mungos.org/volunteer_role/creative-activities-volunteer/",
+      "url_specificity": "role",
+      "org_id": "st-mungos",
+      "coords": null,
+      "provenance": {
+        "extracted_at": "2026-10-31T21:12:16+00:00",
+        "method": "llm",
+        "reviewed_by_human": false,
+        "confidence": 1.0,
+        "source_url": "https://www.mungos.org/volunteer_role/creative-activities-volunteer/",
+        "verified_fields": [
+          "status",
+          "screening.dbs",
+          "screening.references",
+          "screening.min_age",
+          "specific_times",
+          "commitment"
+        ],
+        "unsupported_fields": []
+      }
     },
     {
       "id": "st-mungos-outreach-westminster",
@@ -212,9 +198,10 @@
       "typical_shift_hours": null,
       "when": [
         "weekday_daytime",
-        "weekday_evening"
+        "weekday_evening",
+        "overnight"
       ],
-      "specific_times": "Bournemouth: 1 shift a week; Reading: at least 1 shift a month",
+      "specific_times": null,
       "activity": "outreach",
       "location_type": "in_person",
       "postcode_district": null,
@@ -235,25 +222,24 @@
       "url_specificity": "role",
       "coords": null,
       "provenance": {
-        "extracted_at": "2026-10-31T21:12:16+00:00",
+        "extracted_at": "2026-11-30T09:33:19+00:00",
         "method": "llm",
-        "reviewed_by_human": false,
-        "confidence": 1.0,
+        "reviewed_by_human": true,
+        "confidence": 0.17,
         "source_url": "https://www.mungos.org/volunteer_role/outreach-volunteer/",
         "verified_fields": [
-          "status",
-          "screening.dbs",
-          "screening.references",
-          "screening.interview",
-          "screening.min_age",
-          "specific_times",
           "commitment"
         ],
-        "unsupported_fields": []
+        "unsupported_fields": [
+          "specific_times"
+        ]
       },
       "stated_places": [
         "Bournemouth",
-        "Reading"
+        "Ealing",
+        "Reading",
+        "Tower Hamlets",
+        "Southwark"
       ]
     },
     {
@@ -318,13 +304,13 @@
       "org_id": "st-mungos",
       "title": "Gardening Group Volunteer",
       "what_youd_do": "Lead gardening sessions with clients at a St Mungo's service, letting each person learn at their own speed, and tend the outdoor space there.",
-      "commitment": "weekly",
-      "min_term_months": null,
+      "commitment": "long_term",
+      "min_term_months": 6,
       "typical_shift_hours": null,
       "when": [
         "weekday_daytime"
       ],
-      "specific_times": "Mon-Fri daytime; Brent 4 hours a week, Camden/Haringey flexible",
+      "specific_times": "Mon-Fri 10am-5pm; flexible with days and hours",
       "activity": "practical",
       "location_type": "in_person",
       "postcode_district": null,
@@ -339,9 +325,7 @@
       "skills": [
         "gardening"
       ],
-      "eligibility": [
-        "Camden placement is women only"
-      ],
+      "eligibility": [],
       "seasonal_window": null,
       "next_intake": null,
       "status": "open",
@@ -349,185 +333,75 @@
       "url_specificity": "role",
       "coords": null,
       "provenance": {
-        "extracted_at": "2026-10-17T22:08:14+00:00",
+        "extracted_at": "2026-11-30T09:33:19+00:00",
         "method": "llm",
         "reviewed_by_human": true,
-        "confidence": 1.0,
+        "confidence": 0.86,
         "source_url": "https://www.mungos.org/volunteer_role/gardening-group-volunteer/",
         "verified_fields": [
           "status",
           "screening.dbs",
           "screening.references",
-          "screening.interview",
           "screening.min_age",
           "specific_times",
-          "commitment",
-          "eligibility"
+          "commitment"
         ],
         "unsupported_fields": []
       },
       "stated_places": [
-        "Brent",
-        "Camden",
         "Haringey"
       ]
     },
     {
-      "title": "Cooking Group Volunteer",
-      "what_youd_do": "Cook alongside clients, helping choose recipes and buy ingredients so people can socialise over a meal.",
-      "commitment": "weekly",
+      "id": "st-mungos-streetlink-london-volunteer",
+      "title": "StreetLink London Volunteer",
+      "what_youd_do": "Take calls on the StreetLink London phone line, working from St Mungo's head office in Farringdon.",
+      "commitment": "unknown",
       "min_term_months": 6,
-      "typical_shift_hours": 2,
+      "typical_shift_hours": null,
       "when": [
         "weekday_daytime",
         "weekday_evening"
       ],
-      "specific_times": "Mon-Fri between 12pm-7pm, 2 hours per week",
-      "activity": "cooking_serving",
+      "specific_times": null,
+      "activity": "advice",
       "location_type": "in_person",
-      "who_can_apply": "individual",
+      "who_can_apply": "unknown",
       "postcode_district": null,
       "stated_places": [
-        "Southwark"
+        "Farringdon"
       ],
       "screening": {
-        "dbs": "required_unspecified",
-        "references": true,
-        "interview": true,
-        "min_age": 18,
-        "induction": "Level 2 food hygiene certificate needed; arranged online by St Mungo's."
+        "dbs": "unknown",
+        "references": null,
+        "interview": null,
+        "min_age": null,
+        "induction": "Short introduction call, then a group training session at head office"
       },
       "skills": [],
       "eligibility": [],
       "seasonal_window": null,
       "next_intake": null,
       "status": "open",
-      "apply_url": "https://www.mungos.org/volunteer_role/cooking-group-volunteer/",
+      "apply_url": "https://www.mungos.org/volunteer_role/streetlink-london-volunteer/",
       "url_specificity": "role",
-      "id": "st-mungos-cooking-group-volunteer",
       "org_id": "st-mungos",
       "coords": null,
       "provenance": {
-        "extracted_at": "2026-10-17T22:08:14+00:00",
+        "extracted_at": "2026-11-30T09:33:19+00:00",
         "method": "llm",
         "reviewed_by_human": true,
         "confidence": 1.0,
-        "source_url": "https://www.mungos.org/volunteer_role/cooking-group-volunteer/",
+        "source_url": "https://www.mungos.org/get-involved/volunteer/current-volunteering-opportunities/",
         "verified_fields": [
-          "status",
+          "status"
+        ],
+        "unsupported_fields": [
           "screening.dbs",
-          "screening.references",
-          "screening.interview",
           "screening.min_age",
           "specific_times",
           "commitment"
-        ],
-        "unsupported_fields": []
-      }
-    },
-    {
-      "min_term_months": 6,
-      "typical_shift_hours": null,
-      "postcode_district": null,
-      "stated_places": [
-        "Haringey"
-      ],
-      "skills": [],
-      "eligibility": [
-        "Only open to people with lived experience of homelessness or the issues around it"
-      ],
-      "seasonal_window": null,
-      "next_intake": null,
-      "id": "st-mungos-housing-first-peer-volunteer",
-      "title": "Housing First Peer Volunteer",
-      "what_youd_do": "Work beside Housing First staff in Haringey, using your own experience of homelessness to build trust with tenants and help them keep their homes.",
-      "commitment": "long_term",
-      "when": [
-        "weekday_daytime"
-      ],
-      "specific_times": "Mon-Fri 9am-5pm, up to 2 days per week",
-      "activity": "mentoring",
-      "location_type": "in_person",
-      "who_can_apply": "unknown",
-      "screening": {
-        "dbs": "required_unspecified",
-        "references": true,
-        "interview": null,
-        "min_age": 18,
-        "induction": null
-      },
-      "status": "open",
-      "apply_url": "https://www.mungos.org/volunteer_role/housing-first-peer-volunteer/",
-      "url_specificity": "role",
-      "org_id": "st-mungos",
-      "coords": null,
-      "provenance": {
-        "extracted_at": "2026-10-31T21:12:16+00:00",
-        "method": "llm",
-        "reviewed_by_human": false,
-        "confidence": 1.0,
-        "source_url": "https://www.mungos.org/volunteer_role/housing-first-peer-volunteer/",
-        "verified_fields": [
-          "status",
-          "screening.dbs",
-          "screening.references",
-          "screening.min_age",
-          "specific_times",
-          "commitment",
-          "eligibility"
-        ],
-        "unsupported_fields": []
-      }
-    },
-    {
-      "min_term_months": 6,
-      "typical_shift_hours": null,
-      "postcode_district": null,
-      "stated_places": [
-        "Westminster"
-      ],
-      "skills": [],
-      "eligibility": [],
-      "seasonal_window": null,
-      "next_intake": null,
-      "id": "st-mungos-creative-activities-volunteer",
-      "title": "Creative Activities Volunteer",
-      "what_youd_do": "Run arts and creative sessions with clients at a Westminster service, helping people express themselves and grow in confidence.",
-      "commitment": "weekly",
-      "when": [
-        "weekday_daytime"
-      ],
-      "specific_times": "Mon-Fri 9am-5pm, 1-2 hours per week (afternoon preferred)",
-      "activity": "teaching",
-      "location_type": "in_person",
-      "who_can_apply": "unknown",
-      "screening": {
-        "dbs": "required_unspecified",
-        "references": true,
-        "interview": null,
-        "min_age": 18,
-        "induction": null
-      },
-      "status": "open",
-      "apply_url": "https://www.mungos.org/volunteer_role/creative-activities-volunteer/",
-      "url_specificity": "role",
-      "org_id": "st-mungos",
-      "coords": null,
-      "provenance": {
-        "extracted_at": "2026-10-31T21:12:16+00:00",
-        "method": "llm",
-        "reviewed_by_human": false,
-        "confidence": 1.0,
-        "source_url": "https://www.mungos.org/volunteer_role/creative-activities-volunteer/",
-        "verified_fields": [
-          "status",
-          "screening.dbs",
-          "screening.references",
-          "screening.min_age",
-          "specific_times",
-          "commitment"
-        ],
-        "unsupported_fields": []
+        ]
       }
     }
   ]

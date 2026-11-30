@@ -19,8 +19,8 @@
     "lived_experience_roles": false,
     "robots_allowed": true,
     "check": {
-      "last_attempt": "2026-10-31T21:12:16+00:00",
-      "last_success": "2026-10-31T21:12:16+00:00",
+      "last_attempt": "2026-11-30T09:33:19+00:00",
+      "last_success": "2026-11-30T09:33:19+00:00",
       "link_status": "ok",
       "content_hash": null,
       "consecutive_failures": 0,
@@ -51,7 +51,7 @@
       "activity": "advice",
       "location_type": "hybrid",
       "postcode_district": null,
-      "who_can_apply": "individual",
+      "who_can_apply": "unknown",
       "screening": {
         "dbs": "required_unspecified",
         "references": true,
@@ -61,7 +61,7 @@
       },
       "skills": [],
       "eligibility": [
-        "Qualified counsellors, or final-years trainees with over 150 clinical hours",
+        "Qualified counsellors, or final-stage trainees with at least 120 clinical hours",
         "Women only (exempt under the Equality Act 2010)"
       ],
       "seasonal_window": null,
@@ -71,9 +71,9 @@
       "url_specificity": "role",
       "coords": null,
       "provenance": {
-        "extracted_at": "2026-10-24T22:05:54+00:00",
+        "extracted_at": "2026-11-30T09:33:19+00:00",
         "method": "llm",
-        "reviewed_by_human": false,
+        "reviewed_by_human": true,
         "confidence": 1.0,
         "source_url": "https://solacewomensaid.org/vacancy/volunteer-staff-counsellor/",
         "verified_fields": [
@@ -91,29 +91,27 @@
       "stated_places": []
     },
     {
-      "id": "solace-womens-aid-next-steps-peer-mentor",
-      "title": "Next Steps Peer Mentor Volunteer",
-      "what_youd_do": "Phone or meet women who have experienced domestic abuse for a six-week run of peer support, helping rebuild confidence, based at Bexley Library.",
+      "id": "solace-womens-aid-refuge-referral-line-volunteer",
+      "title": "Refuge Referral Line Volunteer",
+      "what_youd_do": "Take phone referrals from women who need a refuge place and match each caller to a free space in a Solace refuge in London, keeping the admin in order.",
       "commitment": "weekly",
       "min_term_months": 6,
       "typical_shift_hours": null,
       "when": [
-        "weekday_daytime"
+        "flexible"
       ],
-      "specific_times": "Min 4 hours a week, Tuesdays, Wednesday or Thursdays",
-      "activity": "mentoring",
-      "location_type": "in_person",
-      "who_can_apply": "individual",
+      "specific_times": "4.5 hours a week at first, rising to 10 hours over 2 days",
+      "activity": "admin",
+      "location_type": "hybrid",
+      "who_can_apply": "unknown",
       "postcode_district": null,
-      "stated_places": [
-        "Bexley"
-      ],
+      "stated_places": [],
       "screening": {
         "dbs": "required_unspecified",
         "references": null,
-        "interview": true,
-        "min_age": 16,
-        "induction": "Induction training, plus role-specific training delivered on site"
+        "interview": null,
+        "min_age": null,
+        "induction": null
       },
       "skills": [],
       "eligibility": [
@@ -121,27 +119,27 @@
       ],
       "seasonal_window": null,
       "next_intake": null,
-      "status": "open",
-      "apply_url": "https://solacewomensaid.org/vacancy/next-steps-peer-mentor/",
+      "status": "closed",
+      "apply_url": "https://solacewomensaid.org/vacancy/refuge-referral-line-volunteer/",
       "url_specificity": "role",
       "org_id": "solace-womens-aid",
       "coords": null,
       "provenance": {
-        "extracted_at": "2026-10-24T22:05:54+00:00",
+        "extracted_at": "2026-11-30T09:33:19+00:00",
         "method": "llm",
-        "reviewed_by_human": false,
+        "reviewed_by_human": true,
         "confidence": 1.0,
-        "source_url": "https://solacewomensaid.org/vacancy/next-steps-peer-mentor/",
+        "source_url": "https://solacewomensaid.org/vacancy/refuge-referral-line-volunteer/",
         "verified_fields": [
           "status",
           "screening.dbs",
-          "screening.interview",
-          "screening.min_age",
           "specific_times",
           "commitment",
           "eligibility"
         ],
-        "unsupported_fields": []
+        "unsupported_fields": [
+          "screening.min_age"
+        ]
       }
     }
   ]

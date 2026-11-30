@@ -1,0 +1,320 @@
+{
+  "agent": "C",
+  "checked_at": "2026-11-30",
+  "orgs": [
+    {
+      "org_id": "solace-womens-aid",
+      "read_status": "ok",
+      "pages_read": [
+        "https://www.solacewomensaid.org/get-involved/volunteer-with-us/",
+        "https://solacewomensaid.org/wp-json/wp/v2/vacancy?job_type=124&per_page=100",
+        "https://solacewomensaid.org/vacancy/volunteer-staff-counsellor/",
+        "https://solacewomensaid.org/vacancy/next-steps-peer-mentor/",
+        "https://solacewomensaid.org/vacancy/refuge-referral-line-volunteer/"
+      ],
+      "volunteer_url_suggestion": null,
+      "org_notes": "Feed (job_type 124) lists 2 vacancies: Refuge Referral Line (closed 27/11/2026, still listed) and Staff Counsellor (closes 10/12/2026). Next Steps Peer Mentor page still loads but closed 06/11/2026 and has left the feed. Staff Counsellor now asks for 120 clinical hours (was 150).",
+      "org_fields": {},
+      "roles": [
+        {
+          "match": "existing",
+          "id": "solace-staff-counsellor",
+          "title": "Volunteer Staff Counsellor",
+          "what_youd_do": "Counsel Solace employees one to one each week, in person or remotely, offering trauma-informed support with stress, burnout and wellbeing.",
+          "commitment": "weekly",
+          "min_term_months": 12,
+          "typical_shift_hours": null,
+          "when": [
+            "flexible"
+          ],
+          "specific_times": "Minimum 3 clinical hours a week plus admin time",
+          "activity": "advice",
+          "location_type": "hybrid",
+          "who_can_apply": "unknown",
+          "postcode_district": null,
+          "stated_places": [],
+          "screening": {
+            "dbs": "required_unspecified",
+            "references": true,
+            "interview": null,
+            "min_age": 16,
+            "induction": "Induction training, plus role-specific training delivered on site"
+          },
+          "skills": [],
+          "eligibility": [
+            "Qualified counsellors, or final-stage trainees with at least 120 clinical hours",
+            "Women only (exempt under the Equality Act 2010)"
+          ],
+          "seasonal_window": null,
+          "next_intake": null,
+          "status": "open",
+          "apply_url": "https://solacewomensaid.org/vacancy/volunteer-staff-counsellor/",
+          "url_specificity": "role",
+          "evidence": {
+            "status": {
+              "url": "https://solacewomensaid.org/vacancy/volunteer-staff-counsellor/",
+              "quote": "Closing date: 10/12/2026 12:00 am"
+            },
+            "screening.dbs": {
+              "url": "https://solacewomensaid.org/vacancy/volunteer-staff-counsellor/",
+              "quote": "subject to enhanced DBS checks where applicable"
+            },
+            "screening.references": {
+              "url": "https://www.solacewomensaid.org/get-involved/volunteer-with-us/",
+              "quote": "which involves providing two references, doing a DBS check, and attending induction training."
+            },
+            "screening.min_age": {
+              "url": "https://www.solacewomensaid.org/get-involved/volunteer-with-us/",
+              "quote": "Unfortunately, we are not able to accept applicants under 16."
+            },
+            "commitment": {
+              "url": "https://solacewomensaid.org/vacancy/volunteer-staff-counsellor/",
+              "quote": "Contract type: Minimum of 1 year commitment required"
+            },
+            "specific_times": {
+              "url": "https://solacewomensaid.org/vacancy/volunteer-staff-counsellor/",
+              "quote": "Hours: Minimum of 3 clinical hours a week +admin time"
+            },
+            "eligibility": {
+              "url": "https://solacewomensaid.org/vacancy/volunteer-staff-counsellor/",
+              "quote": "trainee counsellors in the final stages of their qualification who have completed a minimum of 120 clinical hours"
+            }
+          },
+          "changes_vs_current": [
+            "eligibility: trainee threshold now 120 clinical hours (was 'over 150')",
+            "who_can_apply: individual -> unknown (no page statement, per rule 11)"
+          ]
+        },
+        {
+          "match": "new",
+          "id": "solace-womens-aid-refuge-referral-line-volunteer",
+          "title": "Refuge Referral Line Volunteer",
+          "what_youd_do": "Take phone referrals from women who need a refuge place and match each caller to a free space in a Solace refuge in London, keeping the admin in order.",
+          "commitment": "weekly",
+          "min_term_months": 6,
+          "typical_shift_hours": null,
+          "when": [
+            "flexible"
+          ],
+          "specific_times": "4.5 hours a week at first, rising to 10 hours over 2 days",
+          "activity": "admin",
+          "location_type": "hybrid",
+          "who_can_apply": "unknown",
+          "postcode_district": null,
+          "stated_places": [],
+          "screening": {
+            "dbs": "required_unspecified",
+            "references": null,
+            "interview": null,
+            "min_age": null,
+            "induction": null
+          },
+          "skills": [],
+          "eligibility": [
+            "Women only (exempt under the Equality Act 2010)"
+          ],
+          "seasonal_window": null,
+          "next_intake": null,
+          "status": "closed",
+          "apply_url": "https://solacewomensaid.org/vacancy/refuge-referral-line-volunteer/",
+          "url_specificity": "role",
+          "evidence": {
+            "status": {
+              "url": "https://solacewomensaid.org/vacancy/refuge-referral-line-volunteer/",
+              "quote": "Closing date: 27/11/2026 12:00 am"
+            },
+            "screening.dbs": {
+              "url": "https://solacewomensaid.org/vacancy/refuge-referral-line-volunteer/",
+              "quote": "subject to enhanced DBS checks where applicable"
+            },
+            "commitment": {
+              "url": "https://solacewomensaid.org/vacancy/refuge-referral-line-volunteer/",
+              "quote": "Minimum of 6 months commitment"
+            },
+            "specific_times": {
+              "url": "https://solacewomensaid.org/vacancy/refuge-referral-line-volunteer/",
+              "quote": "Hours: 4.5 hours per week initially; increasing to 10 hours per week which can be spread over a 2 days per week."
+            },
+            "eligibility": {
+              "url": "https://solacewomensaid.org/vacancy/refuge-referral-line-volunteer/",
+              "quote": "our volunteer opportunities are open to women only (exempt under the Equality Act 2010, Schedule 9, Part 1)"
+            }
+          },
+          "changes_vs_current": []
+        }
+      ],
+      "retire": [
+        {
+          "id": "solace-womens-aid-next-steps-peer-mentor",
+          "basis": "not_on_board",
+          "reason": "Closing date 06/11/2026 has passed and the role is no longer in the Solace vacancy feed (job_type 124) or the Current Volunteering Opportunities list; its page still loads but the offer has expired."
+        }
+      ]
+    },
+    {
+      "org_id": "housing-justice",
+      "read_status": "ok",
+      "pages_read": [
+        "https://housingjustice.org.uk/get-involved",
+        "https://housingjustice.org.uk/citadel/volunteer-signup",
+        "https://housingjustice.org.uk/donate-or-get-involved/become-a-host/becoming-a-host",
+        "https://housingjustice.org.uk/hosting-project",
+        "https://simplyvolunteerlondon.uk/roles-search?keyword=Housing+Justice",
+        "https://simplyvolunteerlondon.uk/role/3578/21/greenwich/citadel-mentor-empowering-lives-ending-homelessness",
+        "https://simplyvolunteerlondon.uk/role/5247/22/hackney/volunteer-community-connector"
+      ],
+      "volunteer_url_suggestion": null,
+      "org_notes": "Simply Volunteer lists 2 Housing Justice roles, both Citadel: Community Connector (Hackney/N+E London, DBS, 18+) and Citadel Mentor (SE London boroughs, enhanced DBS). Both fold into our one Citadel record. The Citadel signup page itself no longer states DBS, age or hours. No night shelter roles on the site.",
+      "org_fields": {},
+      "roles": [
+        {
+          "match": "existing",
+          "id": "housing-justice-citadel",
+          "title": "Citadel Volunteer",
+          "what_youd_do": "Give one-to-one practical and emotional support to someone moving into a new home, such as coffee chats, setting up bills and linking them to local services.",
+          "commitment": "weekly",
+          "min_term_months": null,
+          "typical_shift_hours": null,
+          "when": [
+            "flexible"
+          ],
+          "specific_times": "1-3 hours a week",
+          "activity": "befriending",
+          "location_type": "in_person",
+          "who_can_apply": "unknown",
+          "postcode_district": null,
+          "stated_places": [],
+          "screening": {
+            "dbs": "required_unspecified",
+            "references": null,
+            "interview": null,
+            "min_age": 18,
+            "induction": "Full induction, training and ongoing supervision"
+          },
+          "skills": [],
+          "eligibility": [],
+          "seasonal_window": null,
+          "next_intake": null,
+          "status": "open",
+          "apply_url": "https://housingjustice.org.uk/citadel/volunteer-signup",
+          "url_specificity": "role",
+          "evidence": {
+            "status": {
+              "url": "https://simplyvolunteerlondon.uk/role/5247/22/hackney/volunteer-community-connector",
+              "quote": "We are recruiting community connector volunteers."
+            },
+            "screening.dbs": {
+              "url": "https://simplyvolunteerlondon.uk/role/5247/22/hackney/volunteer-community-connector",
+              "quote": "We will arrange a DBS check."
+            },
+            "screening.min_age": {
+              "url": "https://simplyvolunteerlondon.uk/role/5247/22/hackney/volunteer-community-connector",
+              "quote": "18+"
+            },
+            "commitment": {
+              "url": "https://simplyvolunteerlondon.uk/role/5247/22/hackney/volunteer-community-connector",
+              "quote": "We ask that you commit to volunteering for at least an hour a week, for up to six months."
+            },
+            "specific_times": {
+              "url": "https://simplyvolunteerlondon.uk/role/3578/21/greenwich/citadel-mentor-empowering-lives-ending-homelessness",
+              "quote": "1-3 HOURS A WEEK."
+            }
+          },
+          "changes_vs_current": []
+        },
+        {
+          "match": "existing",
+          "id": "housing-justice-host",
+          "title": "Volunteer Host",
+          "what_youd_do": "Offer your spare room to a destitute migrant for several months, with training, a home assessment and ongoing support from the Housing Justice team.",
+          "commitment": "long_term",
+          "min_term_months": 3,
+          "typical_shift_hours": null,
+          "when": [
+            "overnight"
+          ],
+          "specific_times": null,
+          "activity": "hosting",
+          "location_type": "own_home",
+          "who_can_apply": "unknown",
+          "postcode_district": null,
+          "stated_places": [
+            "London"
+          ],
+          "screening": {
+            "dbs": "required_unspecified",
+            "references": null,
+            "interview": null,
+            "min_age": null,
+            "induction": "Online host induction session and access to the Host Handbook"
+          },
+          "skills": [],
+          "eligibility": [
+            "People with a spare room"
+          ],
+          "seasonal_window": null,
+          "next_intake": null,
+          "status": "open",
+          "apply_url": "https://housingjustice.org.uk/donate-or-get-involved/become-a-host/becoming-a-host",
+          "url_specificity": "role",
+          "evidence": {
+            "status": {
+              "url": "https://housingjustice.org.uk/donate-or-get-involved/become-a-host/becoming-a-host",
+              "quote": "please register your interest, even if you are not available to start hosting immediately."
+            },
+            "screening.dbs": {
+              "url": "https://housingjustice.org.uk/donate-or-get-involved/become-a-host/becoming-a-host",
+              "quote": "DBS check completed for all adults living in your household."
+            },
+            "commitment": {
+              "url": "https://housingjustice.org.uk/hosting-project",
+              "quote": "A host welcomes a guest into their home for 3-12 months."
+            },
+            "eligibility": {
+              "url": "https://housingjustice.org.uk/donate-or-get-involved/become-a-host/becoming-a-host",
+              "quote": "make their spare room available for some of the most vulnerable and marginalised people in our society."
+            },
+            "stated_places": {
+              "url": "https://housingjustice.org.uk/hosting-project",
+              "quote": "Please get in touch if you’re interested in becoming a host in London, Cardiff or Newport"
+            }
+          },
+          "changes_vs_current": [
+            "who_can_apply: individual -> unknown (no page statement, per rule 11)"
+          ]
+        }
+      ],
+      "retire": []
+    },
+    {
+      "org_id": "single-homeless-project",
+      "read_status": "read_failed",
+      "pages_read": [],
+      "volunteer_url_suggestion": null,
+      "org_notes": "Not read: the shared WebFetch budget (100/hour) was exhausted before any SHP page was fetched (proxy HTTP 403). Existing data left untouched. Christmas Day Hostel role needs a date/closing check next run.",
+      "org_fields": {},
+      "roles": [],
+      "retire": []
+    },
+    {
+      "org_id": "depaul-uk",
+      "read_status": "read_failed",
+      "pages_read": [],
+      "volunteer_url_suggestion": null,
+      "org_notes": "Not read: the shared WebFetch budget (100/hour) was exhausted before any Depaul page was fetched (proxy HTTP 403). Existing data left untouched.",
+      "org_fields": {},
+      "roles": [],
+      "retire": []
+    },
+    {
+      "org_id": "glass-door",
+      "read_status": "read_failed",
+      "pages_read": [],
+      "volunteer_url_suggestion": null,
+      "org_notes": "Not read: the shared WebFetch budget (100/hour) was exhausted before any Glass Door page was fetched (proxy HTTP 403). Existing data left untouched. Winter shelter record is seasonal_closed while its window (Nov-Apr) has started; recheck soon.",
+      "org_fields": {},
+      "roles": [],
+      "retire": []
+    }
+  ]
+}

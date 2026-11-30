@@ -1,0 +1,993 @@
+{
+  "agent": "F",
+  "checked_at": "2026-11-30",
+  "orgs": [
+    {
+      "org_id": "the-big-issue-foundation",
+      "read_status": "ok",
+      "pages_read": [
+        "https://www.bigissue.com/partner-with-the-big-issue-group/engage-your-staff/volunteering-with-the-big-issue/"
+      ],
+      "volunteer_url_suggestion": null,
+      "org_notes": "Page lists volunteering in 8 cities incl. London (office admin, front-desk vendor support) and says to apply by email to volunteering@bigissue.com; no vacancy list, no DBS/age. References asked 'for some roles' only, so references left null. No charity number on the page.",
+      "org_fields": {},
+      "roles": [
+        {
+          "id": "the-big-issue-frontline-office",
+          "title": "Frontline Office Volunteer",
+          "what_youd_do": "Work in their London frontline office — admin, and the front desk where vendors come in for magazines and for help with whatever else is going on.",
+          "commitment": "unknown",
+          "min_term_months": null,
+          "typical_shift_hours": null,
+          "when": [
+            "weekday_daytime"
+          ],
+          "specific_times": null,
+          "activity": "admin",
+          "location_type": "in_person",
+          "postcode_district": null,
+          "who_can_apply": "individual",
+          "screening": {
+            "dbs": "unknown",
+            "references": null,
+            "interview": null,
+            "min_age": null,
+            "induction": "Training in safeguarding, health and safety and data protection. Some roles ask for a reference."
+          },
+          "skills": [],
+          "eligibility": [],
+          "seasonal_window": null,
+          "next_intake": null,
+          "status": "open",
+          "apply_url": "https://www.bigissue.com/partner-with-the-big-issue-group/engage-your-staff/volunteering-with-the-big-issue/",
+          "url_specificity": "org_volunteer_page",
+          "stated_places": [],
+          "match": "existing",
+          "evidence": {
+            "status": {
+              "url": "https://www.bigissue.com/partner-with-the-big-issue-group/engage-your-staff/volunteering-with-the-big-issue/",
+              "quote": "We have volunteering options available in the following locations:"
+            },
+            "screening.induction": {
+              "url": "https://www.bigissue.com/partner-with-the-big-issue-group/engage-your-staff/volunteering-with-the-big-issue/",
+              "quote": "Safeguarding Vulnerable Adults, General Health and Safety, and Data Protection among others."
+            },
+            "activity": {
+              "url": "https://www.bigissue.com/partner-with-the-big-issue-group/engage-your-staff/volunteering-with-the-big-issue/",
+              "quote": "Whether you’re interested in helping out with office admin, or supporting vendors at the front desk,"
+            },
+            "apply": {
+              "url": "https://www.bigissue.com/partner-with-the-big-issue-group/engage-your-staff/volunteering-with-the-big-issue/",
+              "quote": "For each role you will need to fill out a short application form telling us why you would like to carry out the role."
+            },
+            "references_note": {
+              "url": "https://www.bigissue.com/partner-with-the-big-issue-group/engage-your-staff/volunteering-with-the-big-issue/",
+              "quote": "For some roles, we’ll ask you to provide references."
+            }
+          },
+          "changes_vs_current": [
+            "commitment weekly -> unknown: the page states no frequency; the only 'once a week' is one volunteer's testimonial"
+          ]
+        }
+      ],
+      "retire": []
+    },
+    {
+      "org_id": "the-connection-at-st-martins",
+      "read_status": "partial",
+      "pages_read": [
+        "https://www.connection-at-stmartins.org.uk/volunteer/"
+      ],
+      "volunteer_url_suggestion": null,
+      "org_notes": "Festive volunteering (21 Dec-10 Jan) is open via a Microsoft Forms sign-up linked on the page: day-centre meals Mon-Fri and night shelter 20:00-22:00. 'Mon-Fri'/'Mon-Sun' came from the page summary, not a verbatim quote. corporate_partnerships page not read: shared fetch budget ran out.",
+      "org_fields": {},
+      "roles": [
+        {
+          "id": "cstm-events-support",
+          "title": "Events Support",
+          "what_youd_do": "Help set up at the Connection's events and keep things running smoothly on the day, with free entry to the event itself.",
+          "commitment": "one_off",
+          "min_term_months": null,
+          "typical_shift_hours": null,
+          "when": [
+            "flexible"
+          ],
+          "specific_times": "Half a day to a day, ad hoc through the year",
+          "activity": "fundraising",
+          "location_type": "in_person",
+          "postcode_district": null,
+          "who_can_apply": "unknown",
+          "screening": {
+            "dbs": "unknown",
+            "references": null,
+            "interview": null,
+            "min_age": null,
+            "induction": null
+          },
+          "skills": [],
+          "eligibility": [],
+          "seasonal_window": null,
+          "next_intake": null,
+          "status": "unknown",
+          "apply_url": "https://www.connection-at-stmartins.org.uk/volunteer/",
+          "url_specificity": "org_volunteer_page",
+          "stated_places": [],
+          "match": "existing",
+          "evidence": {
+            "specific_times": {
+              "url": "https://www.connection-at-stmartins.org.uk/volunteer/",
+              "quote": "Time commitment: ½ day – 1 day on an ad hoc basis throughout the year"
+            },
+            "commitment": {
+              "url": "https://www.connection-at-stmartins.org.uk/volunteer/",
+              "quote": "Time commitment: ½ day – 1 day on an ad hoc basis throughout the year"
+            },
+            "activity": {
+              "url": "https://www.connection-at-stmartins.org.uk/volunteer/",
+              "quote": "As an events support volunteer, you’ll help us set-up and make sure our events runs smoothly."
+            }
+          },
+          "changes_vs_current": [
+            "status open -> unknown: page describes the role and gives an events email but does not say it is recruiting",
+            "who_can_apply individual -> unknown: no page statement"
+          ]
+        },
+        {
+          "id": "cstm-corporate-day-centre",
+          "title": "Day Centre, for Partner Companies",
+          "what_youd_do": "Serve breakfast or lunch in the day centre kitchen one day a week for a set month or more, or join community activity groups, as part of a partner company team.",
+          "commitment": "weekly",
+          "min_term_months": null,
+          "typical_shift_hours": 2,
+          "when": [
+            "weekday_daytime"
+          ],
+          "specific_times": "Breakfast 9-11am or lunch 10.45am-12.45pm; weekly for 1, 3 or 6 months",
+          "activity": "varies",
+          "location_type": "in_person",
+          "postcode_district": "WC2N",
+          "who_can_apply": "team_only",
+          "screening": {
+            "dbs": "unknown",
+            "references": null,
+            "interview": null,
+            "min_age": null,
+            "induction": null
+          },
+          "skills": [],
+          "eligibility": [
+            "Companies that are financial partners of the charity"
+          ],
+          "seasonal_window": null,
+          "next_intake": null,
+          "status": "open",
+          "apply_url": "https://www.connection-at-stmartins.org.uk/corporate_partnerships/",
+          "url_specificity": "role",
+          "stated_places": [],
+          "match": "existing",
+          "evidence": {
+            "eligibility": {
+              "url": "https://www.connection-at-stmartins.org.uk/volunteer/",
+              "quote": "We reserve these opportunities for our financial partners as part of their partnership with us."
+            },
+            "who_can_apply": {
+              "url": "https://www.connection-at-stmartins.org.uk/volunteer/",
+              "quote": "We reserve these opportunities for our financial partners as part of their partnership with us."
+            }
+          },
+          "changes_vs_current": []
+        },
+        {
+          "id": "cstm-day-centre-volunteer",
+          "title": "Festive Day Centre Volunteer (breakfast and lunch)",
+          "what_youd_do": "Over Christmas and New Year, serve hot breakfasts and lunches to rough sleepers at the Adelaide Street day centre, then clean up and wash dishes.",
+          "commitment": "unknown",
+          "min_term_months": null,
+          "typical_shift_hours": null,
+          "when": [
+            "weekday_daytime"
+          ],
+          "specific_times": "Mon-Fri 8:30-11:00 or 10:30-13:00, 21 Dec to 10 Jan",
+          "activity": "cooking_serving",
+          "location_type": "in_person",
+          "who_can_apply": "unknown",
+          "postcode_district": "WC2N",
+          "stated_places": [],
+          "screening": {
+            "dbs": "unknown",
+            "references": null,
+            "interview": null,
+            "min_age": null,
+            "induction": null
+          },
+          "skills": [],
+          "eligibility": [],
+          "seasonal_window": {
+            "start_month": 12,
+            "end_month": 1
+          },
+          "next_intake": null,
+          "status": "open",
+          "apply_url": "https://www.connection-at-stmartins.org.uk/volunteer/",
+          "url_specificity": "org_volunteer_page",
+          "match": "existing",
+          "evidence": {
+            "status": {
+              "url": "https://www.connection-at-stmartins.org.uk/volunteer/",
+              "quote": "Join our volunteer team and help us provide these essential services over the festive season."
+            },
+            "seasonal_window": {
+              "url": "https://www.connection-at-stmartins.org.uk/volunteer/",
+              "quote": "From December 21st to January 10th, volunteers will help us with two of our essential services:"
+            },
+            "specific_times": {
+              "url": "https://www.connection-at-stmartins.org.uk/volunteer/",
+              "quote": "Shifts: 8:30 to 11:00 and 10:30 to 13:00"
+            },
+            "postcode_district": {
+              "url": "https://www.connection-at-stmartins.org.uk/volunteer/",
+              "quote": "You come to our day centre on Adelaide Street to volunteer."
+            }
+          },
+          "changes_vs_current": [
+            "status closed -> open: festive registration now live (button 'Register to volunteer over the festive season')",
+            "retitled and narrowed to the festive breakfast/lunch service; activity varies -> cooking_serving",
+            "when flexible -> weekday_daytime; specific_times added",
+            "seasonal_window 12-2 -> 12-1 (21 Dec to 10 Jan)"
+          ]
+        },
+        {
+          "match": "new",
+          "id": "the-connection-at-st-martins-festive-night-shelter-volunteer",
+          "title": "Festive Night Shelter Volunteer",
+          "what_youd_do": "Evening shifts over the festive fortnight at the Connection's night shelter: put out camping beds, hand round snacks and hot drinks, and give out donated items.",
+          "commitment": "unknown",
+          "min_term_months": null,
+          "typical_shift_hours": 2,
+          "when": [
+            "weekday_evening",
+            "weekend_evening"
+          ],
+          "specific_times": "20:00-22:00, Mon-Sun, 21 Dec to 10 Jan",
+          "activity": "practical",
+          "location_type": "in_person",
+          "who_can_apply": "unknown",
+          "postcode_district": null,
+          "stated_places": [],
+          "screening": {
+            "dbs": "unknown",
+            "references": null,
+            "interview": null,
+            "min_age": null,
+            "induction": null
+          },
+          "skills": [],
+          "eligibility": [],
+          "seasonal_window": {
+            "start_month": 12,
+            "end_month": 1
+          },
+          "next_intake": null,
+          "status": "open",
+          "apply_url": "https://www.connection-at-stmartins.org.uk/volunteer/",
+          "url_specificity": "org_volunteer_page",
+          "evidence": {
+            "status": {
+              "url": "https://www.connection-at-stmartins.org.uk/volunteer/",
+              "quote": "Join our volunteer team and help us provide these essential services over the festive season."
+            },
+            "seasonal_window": {
+              "url": "https://www.connection-at-stmartins.org.uk/volunteer/",
+              "quote": "From December 21st to January 10th, volunteers will help us with two of our essential services:"
+            },
+            "specific_times": {
+              "url": "https://www.connection-at-stmartins.org.uk/volunteer/",
+              "quote": "Shift: 20:00 to 22:00"
+            }
+          },
+          "changes_vs_current": []
+        }
+      ],
+      "retire": []
+    },
+    {
+      "org_id": "the-passage",
+      "read_status": "partial",
+      "pages_read": [
+        "https://passage.org.uk/volunteering-vacancies/",
+        "https://passage.org.uk/volunteering/kitchen-support-volunteer-resource-centre/",
+        "https://passage.org.uk/volunteering/kitchen-support-volunteer-phac/",
+        "https://passage.org.uk/volunteering/clothing-store-laundry-service-volunteer/",
+        "https://passage.org.uk/volunteering/sports-activities-volunteer/"
+      ],
+      "volunteer_url_suggestion": null,
+      "org_notes": "Vacancies page still lists all 8 held roles, no closing dates. Only 4 role pages read before the shared fetch budget ran out; reception (PHAC), afro barber, women's hairdresser and station collector were not re-read and are left untouched (still listed on the vacancies page). No DBS or interview mentioned on pages read.",
+      "org_fields": {},
+      "roles": [
+        {
+          "id": "the-passage-kitchen-support-resource-centre",
+          "title": "Kitchen Support Volunteer",
+          "what_youd_do": "Join a small kitchen team under a chef, serving hot food and drinks, washing up and clearing down after service at the Victoria resource centre.",
+          "commitment": "weekly",
+          "min_term_months": null,
+          "typical_shift_hours": 3,
+          "when": [
+            "weekday_daytime"
+          ],
+          "specific_times": "Breakfast 9am-12pm or lunch 12.30pm-3.30pm, Monday to Friday",
+          "activity": "cooking_serving",
+          "location_type": "in_person",
+          "postcode_district": "SW1P",
+          "who_can_apply": "individual",
+          "screening": {
+            "dbs": "unknown",
+            "references": true,
+            "interview": null,
+            "min_age": 18,
+            "induction": "Kitchen induction on day one and Level One Food Safety training; travel expenses reimbursed"
+          },
+          "skills": [],
+          "eligibility": [],
+          "seasonal_window": null,
+          "next_intake": null,
+          "status": "open",
+          "apply_url": "https://passage.org.uk/volunteering/kitchen-support-volunteer-resource-centre/",
+          "url_specificity": "role",
+          "stated_places": [],
+          "match": "existing",
+          "evidence": {
+            "status": {
+              "url": "https://passage.org.uk/volunteering/kitchen-support-volunteer-resource-centre/",
+              "quote": "Apply now"
+            },
+            "screening.min_age": {
+              "url": "https://passage.org.uk/volunteering/kitchen-support-volunteer-resource-centre/",
+              "quote": "Applicants must be 18 years old or over"
+            },
+            "screening.references": {
+              "url": "https://passage.org.uk/volunteering/kitchen-support-volunteer-resource-centre/",
+              "quote": "We will ask for personal references"
+            },
+            "specific_times": {
+              "url": "https://passage.org.uk/volunteering/kitchen-support-volunteer-resource-centre/",
+              "quote": "Breakfast: 9.00am – 12.00pm, Monday – Friday"
+            },
+            "commitment": {
+              "url": "https://passage.org.uk/volunteering/kitchen-support-volunteer-resource-centre/",
+              "quote": "We are seeking individuals who can volunteer once a week or fortnight"
+            },
+            "who_can_apply": {
+              "url": "https://passage.org.uk/volunteering/kitchen-support-volunteer-resource-centre/",
+              "quote": "We are seeking individuals who can volunteer once a week or fortnight"
+            },
+            "screening.induction": {
+              "url": "https://passage.org.uk/volunteering/kitchen-support-volunteer-resource-centre/",
+              "quote": "Kitchen specific induction on your first day"
+            },
+            "postcode_district": {
+              "url": "https://passage.org.uk/volunteering/kitchen-support-volunteer-resource-centre/",
+              "quote": "The Passage Resource Centre, St Vincent's Centre, Carlisle Place, Victoria, London, SW1P 1NL"
+            }
+          },
+          "changes_vs_current": []
+        },
+        {
+          "id": "the-passage-kitchen-support-phac",
+          "title": "Kitchen Support Volunteer, Passage House",
+          "what_youd_do": "Help the chef at the Passage House hostel prepare evening meals and next-morning breakfast bags, wash up and keep the kitchen hygienic.",
+          "commitment": "weekly",
+          "min_term_months": null,
+          "typical_shift_hours": 2,
+          "when": [
+            "weekday_evening",
+            "weekend_evening"
+          ],
+          "specific_times": "Seven days a week, 4.30pm-6.30pm",
+          "activity": "cooking_serving",
+          "location_type": "in_person",
+          "who_can_apply": "individual",
+          "postcode_district": "SW1V",
+          "stated_places": [],
+          "screening": {
+            "dbs": "unknown",
+            "references": true,
+            "interview": null,
+            "min_age": 18,
+            "induction": "First-day kitchen induction and Level One Food Safety training; travel expenses reimbursed"
+          },
+          "skills": [],
+          "eligibility": [],
+          "seasonal_window": null,
+          "next_intake": null,
+          "status": "open",
+          "apply_url": "https://passage.org.uk/volunteering/kitchen-support-volunteer-phac/",
+          "url_specificity": "role",
+          "match": "existing",
+          "evidence": {
+            "status": {
+              "url": "https://passage.org.uk/volunteering/kitchen-support-volunteer-phac/",
+              "quote": "Apply now"
+            },
+            "screening.min_age": {
+              "url": "https://passage.org.uk/volunteering/kitchen-support-volunteer-phac/",
+              "quote": "Applicants must be 18 years old or over"
+            },
+            "screening.references": {
+              "url": "https://passage.org.uk/volunteering/kitchen-support-volunteer-phac/",
+              "quote": "We will ask for personal references"
+            },
+            "specific_times": {
+              "url": "https://passage.org.uk/volunteering/kitchen-support-volunteer-phac/",
+              "quote": "Shifts take place 7 days a week, 4.30pm – 6.30pm"
+            },
+            "commitment": {
+              "url": "https://passage.org.uk/volunteering/kitchen-support-volunteer-phac/",
+              "quote": "Once a week or fortnight."
+            },
+            "screening.induction": {
+              "url": "https://passage.org.uk/volunteering/kitchen-support-volunteer-phac/",
+              "quote": "Training in Level One Food Safety and Hygiene"
+            },
+            "postcode_district": {
+              "url": "https://passage.org.uk/volunteering/kitchen-support-volunteer-phac/",
+              "quote": "Passage House, 1-5 Longmoore Street, London, SW1V 1JH"
+            }
+          },
+          "changes_vs_current": []
+        },
+        {
+          "id": "the-passage-clothing-store-laundry",
+          "title": "Clothing Store and Laundry Volunteer",
+          "what_youd_do": "Help run the laundry and clothing store, working directly with people who come in for a shower, clean clothes and a wash.",
+          "commitment": "weekly",
+          "min_term_months": null,
+          "typical_shift_hours": null,
+          "when": [
+            "weekday_daytime"
+          ],
+          "specific_times": "Mon-Fri, 9am-12pm or 1pm-3.30pm; shifts booked on an online rota",
+          "activity": "shop_warehouse",
+          "location_type": "in_person",
+          "postcode_district": "SW1P",
+          "who_can_apply": "individual",
+          "screening": {
+            "dbs": "unknown",
+            "references": true,
+            "interview": null,
+            "min_age": 18,
+            "induction": "Full induction and training; travel expenses reimbursed"
+          },
+          "skills": [],
+          "eligibility": [],
+          "seasonal_window": null,
+          "next_intake": null,
+          "status": "open",
+          "apply_url": "https://passage.org.uk/volunteering/clothing-store-laundry-service-volunteer/",
+          "url_specificity": "role",
+          "stated_places": [],
+          "match": "existing",
+          "evidence": {
+            "status": {
+              "url": "https://passage.org.uk/volunteering/clothing-store-laundry-service-volunteer/",
+              "quote": "Apply now"
+            },
+            "screening.min_age": {
+              "url": "https://passage.org.uk/volunteering/clothing-store-laundry-service-volunteer/",
+              "quote": "Applicants must be 18 years old or over"
+            },
+            "screening.references": {
+              "url": "https://passage.org.uk/volunteering/clothing-store-laundry-service-volunteer/",
+              "quote": "We will ask for personal references"
+            },
+            "specific_times": {
+              "url": "https://passage.org.uk/volunteering/clothing-store-laundry-service-volunteer/",
+              "quote": "Monday to Friday, 9.00am – 12.00pm or 1.00pm – 3.30pm."
+            },
+            "commitment": {
+              "url": "https://passage.org.uk/volunteering/clothing-store-laundry-service-volunteer/",
+              "quote": "ideally on a weekly or fortnightly basis, but we can be flexible."
+            },
+            "screening.induction": {
+              "url": "https://passage.org.uk/volunteering/clothing-store-laundry-service-volunteer/",
+              "quote": "Induction and training including introduction to homelessness"
+            },
+            "postcode_district": {
+              "url": "https://passage.org.uk/volunteering/clothing-store-laundry-service-volunteer/",
+              "quote": "The Passage Resource Centre, St. Vincent’s Centre, Carlisle Place, Victoria, London, SW1P 1NL"
+            }
+          },
+          "changes_vs_current": []
+        },
+        {
+          "id": "the-passage-sports-activities",
+          "title": "Sports and Activities Volunteer",
+          "what_youd_do": "Encourage and accompany clients at sports, gym, walking and social sessions, and help set up equipment for activities.",
+          "commitment": "flexible",
+          "min_term_months": null,
+          "typical_shift_hours": null,
+          "when": [
+            "flexible"
+          ],
+          "specific_times": "Depends on the activity schedule and your availability",
+          "activity": "teaching",
+          "location_type": "in_person",
+          "postcode_district": null,
+          "who_can_apply": "individual",
+          "screening": {
+            "dbs": "unknown",
+            "references": true,
+            "interview": null,
+            "min_age": 18,
+            "induction": "Full induction and training; travel expenses reimbursed"
+          },
+          "skills": [],
+          "eligibility": [],
+          "seasonal_window": null,
+          "next_intake": null,
+          "status": "open",
+          "apply_url": "https://passage.org.uk/volunteering/sports-activities-volunteer/",
+          "url_specificity": "role",
+          "stated_places": [
+            "Westminster"
+          ],
+          "match": "existing",
+          "evidence": {
+            "status": {
+              "url": "https://passage.org.uk/volunteering/sports-activities-volunteer/",
+              "quote": "Apply now"
+            },
+            "screening.min_age": {
+              "url": "https://passage.org.uk/volunteering/sports-activities-volunteer/",
+              "quote": "Applicants must be 18 years old or over"
+            },
+            "screening.references": {
+              "url": "https://passage.org.uk/volunteering/sports-activities-volunteer/",
+              "quote": "We will ask for personal references"
+            },
+            "specific_times": {
+              "url": "https://passage.org.uk/volunteering/sports-activities-volunteer/",
+              "quote": "Flexible and dependent on activity schedules and volunteer availability."
+            },
+            "commitment": {
+              "url": "https://passage.org.uk/volunteering/sports-activities-volunteer/",
+              "quote": "Flexible and dependent on activity schedules and volunteer availability."
+            },
+            "screening.induction": {
+              "url": "https://passage.org.uk/volunteering/sports-activities-volunteer/",
+              "quote": "Induction and training including introduction to homelessness"
+            },
+            "stated_places": {
+              "url": "https://passage.org.uk/volunteering/sports-activities-volunteer/",
+              "quote": "Passage House, PRC, and Community venues across"
+            }
+          },
+          "changes_vs_current": []
+        }
+      ],
+      "retire": []
+    },
+    {
+      "org_id": "the-whitechapel-mission",
+      "read_status": "partial",
+      "pages_read": [
+        "https://whitechapel.org.uk/volunteering"
+      ],
+      "volunteer_url_suggestion": null,
+      "org_notes": "Overview still says teams only ('We have no vacancies for Individual Volunteers'), bookings up to 4 months ahead; challenge names (Breakfast, Clothing, Sorting Gifts, Advice/Computer Suite) still shown. Individual challenge pages not re-read: shared fetch budget ran out. Fields kept as published.",
+      "org_fields": {},
+      "roles": [
+        {
+          "id": "whitechapel-mission-breakfast-challenge",
+          "title": "Breakfast Challenge",
+          "what_youd_do": "Bring a group from your workplace to prepare and serve the morning meal alongside regular staff. Very early start.",
+          "commitment": "one_off",
+          "min_term_months": null,
+          "typical_shift_hours": 5.75,
+          "when": [
+            "weekday_daytime",
+            "weekend_daytime"
+          ],
+          "specific_times": "On site by 5:45am, finished around 11:30am",
+          "activity": "cooking_serving",
+          "location_type": "in_person",
+          "postcode_district": "E1",
+          "who_can_apply": "team_only",
+          "screening": {
+            "dbs": "unknown",
+            "references": null,
+            "interview": null,
+            "min_age": null,
+            "induction": "First-time groups visit the site beforehand. Not suitable in the third trimester of pregnancy."
+          },
+          "skills": [],
+          "eligibility": [
+            "Teams of 7 to 9 people only",
+            "Over 18, as the page words it"
+          ],
+          "seasonal_window": null,
+          "next_intake": null,
+          "status": "open",
+          "apply_url": "https://whitechapel.org.uk/volunteering/breakfast-challenge",
+          "url_specificity": "role",
+          "stated_places": [],
+          "match": "existing",
+          "evidence": {
+            "who_can_apply": {
+              "url": "https://whitechapel.org.uk/volunteering",
+              "quote": "Our volunteering programme is designed for teams rather than individuals."
+            },
+            "postcode_district": {
+              "url": "https://whitechapel.org.uk/volunteering",
+              "quote": "London E1 1BJ"
+            }
+          },
+          "changes_vs_current": []
+        },
+        {
+          "id": "whitechapel-mission-clothing-challenge",
+          "title": "Clothing Challenge",
+          "what_youd_do": "Bring a group to work through sacks of donated clothing, sorting, measuring, tagging and hanging items ready to be given out.",
+          "commitment": "one_off",
+          "min_term_months": null,
+          "typical_shift_hours": 3.5,
+          "when": [
+            "flexible"
+          ],
+          "specific_times": "On site by 8.45am, finished by 12.15pm",
+          "activity": "shop_warehouse",
+          "location_type": "in_person",
+          "postcode_district": "E1",
+          "who_can_apply": "team_only",
+          "screening": {
+            "dbs": "unknown",
+            "references": null,
+            "interview": null,
+            "min_age": null,
+            "induction": "First-time groups visit the site beforehand. Not suitable in the third trimester of pregnancy."
+          },
+          "skills": [],
+          "eligibility": [
+            "Teams of 10 to 20 people only",
+            "Over 21, as the page words it"
+          ],
+          "seasonal_window": null,
+          "next_intake": null,
+          "status": "open",
+          "apply_url": "https://whitechapel.org.uk/volunteering/clothing-challenge",
+          "url_specificity": "role",
+          "stated_places": [],
+          "match": "existing",
+          "evidence": {
+            "who_can_apply": {
+              "url": "https://whitechapel.org.uk/volunteering",
+              "quote": "Our volunteering programme is designed for teams rather than individuals."
+            },
+            "postcode_district": {
+              "url": "https://whitechapel.org.uk/volunteering",
+              "quote": "London E1 1BJ"
+            },
+            "availability_note": {
+              "url": "https://whitechapel.org.uk/volunteering",
+              "quote": "Clothing challenges and Gift-sorting challenges are controlled by the amount of donations that we receive."
+            }
+          },
+          "changes_vs_current": []
+        },
+        {
+          "id": "whitechapel-mission-advice-challenge",
+          "title": "Advice Challenge",
+          "what_youd_do": "A team of one or two supports guests at the Advice Centre with benefits, housing and employment questions.",
+          "commitment": "one_off",
+          "min_term_months": null,
+          "typical_shift_hours": null,
+          "when": [
+            "weekday_daytime"
+          ],
+          "specific_times": "Advice Centre opens at 8am each weekday",
+          "activity": "advice",
+          "location_type": "in_person",
+          "postcode_district": "E1",
+          "who_can_apply": "team_only",
+          "screening": {
+            "dbs": "unknown",
+            "references": null,
+            "interview": null,
+            "min_age": null,
+            "induction": "Book at least two weeks ahead so the checks can be done and the role explained."
+          },
+          "skills": [],
+          "eligibility": [
+            "Only volunteers the Mission already knows; partner-company staff come first"
+          ],
+          "seasonal_window": null,
+          "next_intake": null,
+          "status": "open",
+          "apply_url": "https://whitechapel.org.uk/volunteering/advice-challenge",
+          "url_specificity": "role",
+          "stated_places": [],
+          "match": "existing",
+          "evidence": {
+            "who_can_apply": {
+              "url": "https://whitechapel.org.uk/volunteering",
+              "quote": "Our volunteering programme is designed for teams rather than individuals."
+            },
+            "postcode_district": {
+              "url": "https://whitechapel.org.uk/volunteering",
+              "quote": "London E1 1BJ"
+            }
+          },
+          "changes_vs_current": []
+        },
+        {
+          "id": "the-whitechapel-mission-harvest-gift-sorting",
+          "title": "Harvest Gift Sorting Challenge",
+          "what_youd_do": "Bring a team to open boxes of donated toiletries and tinned food, sort out unusable items, crate them by type and date-mark them ready to give out.",
+          "commitment": "one_off",
+          "min_term_months": null,
+          "typical_shift_hours": 3.5,
+          "when": [
+            "flexible"
+          ],
+          "specific_times": "On site by 8.45am, finished by 12.15pm",
+          "activity": "shop_warehouse",
+          "location_type": "in_person",
+          "who_can_apply": "team_only",
+          "postcode_district": "E1",
+          "stated_places": [],
+          "screening": {
+            "dbs": "unknown",
+            "references": null,
+            "interview": null,
+            "min_age": null,
+            "induction": "First-time groups visit the site beforehand. Not suitable in the third trimester of pregnancy."
+          },
+          "skills": [],
+          "eligibility": [
+            "Teams of 6 to 10 people only",
+            "Over 18, as the page words it"
+          ],
+          "seasonal_window": null,
+          "next_intake": null,
+          "status": "unknown",
+          "apply_url": "https://whitechapel.org.uk/volunteering/gift-sorting-challenge",
+          "url_specificity": "role",
+          "match": "existing",
+          "evidence": {
+            "who_can_apply": {
+              "url": "https://whitechapel.org.uk/volunteering",
+              "quote": "Our volunteering programme is designed for teams rather than individuals."
+            },
+            "postcode_district": {
+              "url": "https://whitechapel.org.uk/volunteering",
+              "quote": "London E1 1BJ"
+            },
+            "availability_note": {
+              "url": "https://whitechapel.org.uk/volunteering",
+              "quote": "Clothing challenges and Gift-sorting challenges are controlled by the amount of donations that we receive."
+            }
+          },
+          "changes_vs_current": []
+        }
+      ],
+      "retire": []
+    },
+    {
+      "org_id": "west-london-mission",
+      "read_status": "ok",
+      "pages_read": [
+        "https://strides.org.uk/work-for-us/"
+      ],
+      "volunteer_url_suggestion": null,
+      "org_notes": "volunteer_url is Strides' paid-jobs page ('Unfortunately we don't have any current vacancies'); it says nothing about volunteering. No volunteering page found in its links (only 'Clinical placements'); not searched further (fetch budget). No roles held; none added.",
+      "org_fields": {},
+      "roles": [],
+      "retire": []
+    },
+    {
+      "org_id": "women-at-the-well",
+      "read_status": "ok",
+      "pages_read": [
+        "https://www.watw.org.uk/volunteer"
+      ],
+      "volunteer_url_suggestion": null,
+      "org_notes": "All three roles unchanged. Page notes limited volunteer spots and a waitlist ('We often have only a limited number of volunteer spots available.'), and prioritises women who can volunteer flexibly across days. No DBS or age stated.",
+      "org_fields": {},
+      "roles": [
+        {
+          "title": "Kitchen Volunteer",
+          "what_youd_do": "Prepare snacks and light meals for drop-in visitors while chatting and keeping the kitchen area orderly.",
+          "commitment": "weekly",
+          "min_term_months": null,
+          "typical_shift_hours": 3,
+          "when": [
+            "weekday_daytime"
+          ],
+          "specific_times": "Monday through Thursday, 12:30pm to 3:30pm",
+          "activity": "cooking_serving",
+          "location_type": "in_person",
+          "who_can_apply": "individual",
+          "postcode_district": "WC1H",
+          "screening": {
+            "dbs": "unknown",
+            "references": null,
+            "interview": null,
+            "min_age": null,
+            "induction": "Complete a certified online course in food hygiene and receive hands-on training."
+          },
+          "skills": [],
+          "eligibility": [
+            "Women only service"
+          ],
+          "seasonal_window": null,
+          "next_intake": null,
+          "status": "open",
+          "apply_url": "https://www.watw.org.uk/volunteer",
+          "url_specificity": "org_volunteer_page",
+          "id": "watw-kitchen",
+          "stated_places": [],
+          "match": "existing",
+          "evidence": {
+            "status": {
+              "url": "https://www.watw.org.uk/volunteer",
+              "quote": "If your availability doesn’t currently align with our hours, we encourage you to apply and be held on our waitlist."
+            },
+            "eligibility": {
+              "url": "https://www.watw.org.uk/volunteer",
+              "quote": "We are a women-only service and can only accept applications from women."
+            },
+            "specific_times": {
+              "url": "https://www.watw.org.uk/volunteer",
+              "quote": "For the Drop-In ( open 12:30-15:30 Monday through Thursday )"
+            },
+            "commitment": {
+              "url": "https://www.watw.org.uk/volunteer",
+              "quote": "we ask that you pick a regular, weekly Drop-In day, so we know when to expect you and can plan ahead."
+            },
+            "postcode_district": {
+              "url": "https://www.watw.org.uk/volunteer",
+              "quote": "54-55 Birkenhead Street London, UK WC1H 8BB"
+            },
+            "activity": {
+              "url": "https://www.watw.org.uk/volunteer",
+              "quote": "If you can make conversation and whip up a toasted sandwich at the same time, then this is the role for you!"
+            },
+            "screening.induction": {
+              "url": "https://www.watw.org.uk/volunteer",
+              "quote": "You’ll receive hands-on training and complete a certified online course in food hygiene"
+            }
+          },
+          "changes_vs_current": []
+        },
+        {
+          "title": "Activities Volunteer",
+          "what_youd_do": "Facilitate creative workshops or support visitors by engaging in craft sessions and offering a friendly conversation.",
+          "commitment": "weekly",
+          "min_term_months": null,
+          "typical_shift_hours": 3,
+          "when": [
+            "weekday_daytime"
+          ],
+          "specific_times": "Monday through Thursday, 12:30pm to 3:30pm",
+          "activity": "teaching",
+          "location_type": "in_person",
+          "who_can_apply": "individual",
+          "postcode_district": "WC1H",
+          "screening": {
+            "dbs": "unknown",
+            "references": null,
+            "interview": null,
+            "min_age": null,
+            "induction": null
+          },
+          "skills": [
+            "Creative skills",
+            "People skills"
+          ],
+          "eligibility": [
+            "Women only service"
+          ],
+          "seasonal_window": null,
+          "next_intake": null,
+          "status": "open",
+          "apply_url": "https://www.watw.org.uk/volunteer",
+          "url_specificity": "org_volunteer_page",
+          "id": "watw-activities",
+          "stated_places": [],
+          "match": "existing",
+          "evidence": {
+            "status": {
+              "url": "https://www.watw.org.uk/volunteer",
+              "quote": "If your availability doesn’t currently align with our hours, we encourage you to apply and be held on our waitlist."
+            },
+            "eligibility": {
+              "url": "https://www.watw.org.uk/volunteer",
+              "quote": "We are a women-only service and can only accept applications from women."
+            },
+            "specific_times": {
+              "url": "https://www.watw.org.uk/volunteer",
+              "quote": "For the Drop-In ( open 12:30-15:30 Monday through Thursday )"
+            },
+            "commitment": {
+              "url": "https://www.watw.org.uk/volunteer",
+              "quote": "we ask that you pick a regular, weekly Drop-In day, so we know when to expect you and can plan ahead."
+            },
+            "postcode_district": {
+              "url": "https://www.watw.org.uk/volunteer",
+              "quote": "54-55 Birkenhead Street London, UK WC1H 8BB"
+            },
+            "activity": {
+              "url": "https://www.watw.org.uk/volunteer",
+              "quote": "Do you want to lead (or participate in) an activity at the Drop-In?"
+            }
+          },
+          "changes_vs_current": []
+        },
+        {
+          "title": "Reception Volunteer",
+          "what_youd_do": "Welcome visitors at the front desk, handle incoming telephone calls, and schedule appointments.",
+          "commitment": "weekly",
+          "min_term_months": null,
+          "typical_shift_hours": 3,
+          "when": [
+            "weekday_daytime"
+          ],
+          "specific_times": "Monday through Thursday, 12:30pm to 3:30pm",
+          "activity": "admin",
+          "location_type": "in_person",
+          "who_can_apply": "individual",
+          "postcode_district": "WC1H",
+          "screening": {
+            "dbs": "unknown",
+            "references": null,
+            "interview": null,
+            "min_age": null,
+            "induction": null
+          },
+          "skills": [
+            "Communication",
+            "Organization"
+          ],
+          "eligibility": [
+            "Women only service"
+          ],
+          "seasonal_window": null,
+          "next_intake": null,
+          "status": "open",
+          "apply_url": "https://www.watw.org.uk/volunteer",
+          "url_specificity": "org_volunteer_page",
+          "id": "watw-reception",
+          "stated_places": [],
+          "match": "existing",
+          "evidence": {
+            "status": {
+              "url": "https://www.watw.org.uk/volunteer",
+              "quote": "If your availability doesn’t currently align with our hours, we encourage you to apply and be held on our waitlist."
+            },
+            "eligibility": {
+              "url": "https://www.watw.org.uk/volunteer",
+              "quote": "We are a women-only service and can only accept applications from women."
+            },
+            "specific_times": {
+              "url": "https://www.watw.org.uk/volunteer",
+              "quote": "For the Drop-In ( open 12:30-15:30 Monday through Thursday )"
+            },
+            "commitment": {
+              "url": "https://www.watw.org.uk/volunteer",
+              "quote": "we ask that you pick a regular, weekly Drop-In day, so we know when to expect you and can plan ahead."
+            },
+            "postcode_district": {
+              "url": "https://www.watw.org.uk/volunteer",
+              "quote": "54-55 Birkenhead Street London, UK WC1H 8BB"
+            },
+            "activity": {
+              "url": "https://www.watw.org.uk/volunteer",
+              "quote": "We're particularly looking for someone to manage the reception desk,"
+            }
+          },
+          "changes_vs_current": []
+        }
+      ],
+      "retire": []
+    }
+  ]
+}

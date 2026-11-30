@@ -163,162 +163,6 @@
       ]
     },
     {
-      "id": "shelter-winter-bucket-collection",
-      "title": "Winter Bucket Collection Volunteer",
-      "what_youd_do": "Hold collection buckets at community events and in public spaces across London to raise money for Shelter, picking the events that suit you.",
-      "commitment": "flexible",
-      "min_term_months": null,
-      "typical_shift_hours": null,
-      "when": [
-        "flexible"
-      ],
-      "specific_times": "Winter; varied days, evenings and weekends, you choose",
-      "activity": "fundraising",
-      "location_type": "in_person",
-      "who_can_apply": "individual",
-      "postcode_district": null,
-      "stated_places": [
-        "London"
-      ],
-      "screening": {
-        "dbs": "unknown",
-        "references": null,
-        "interview": null,
-        "min_age": null,
-        "induction": "Induction, access to learning and a volunteer handbook; reasonable expenses can be claimed."
-      },
-      "skills": [],
-      "eligibility": [],
-      "seasonal_window": null,
-      "next_intake": null,
-      "status": "open",
-      "apply_url": "https://app.betterimpact.com/PublicEnterprise/EnterpriseGvi?enterpriseGuid=3649308b-8a14-4513-8a59-a4087e2a2ee8&gviGuid=09564b8a-d5c7-4f2e-8ad5-795033944f9a",
-      "url_specificity": "role",
-      "org_id": "shelter",
-      "coords": null,
-      "provenance": {
-        "extracted_at": "2026-10-17T22:08:14+00:00",
-        "method": "platform",
-        "reviewed_by_human": true,
-        "confidence": 1.0,
-        "source_url": "https://england.shelter.org.uk/support_us/volunteer",
-        "verified_fields": [
-          "status",
-          "specific_times",
-          "commitment"
-        ],
-        "unsupported_fields": [
-          "screening.dbs",
-          "screening.min_age",
-          "app.betterimpact.com: facts read from the charity's volunteering platform"
-        ]
-      }
-    },
-    {
-      "id": "shelter-walk-for-home-marshal-2026",
-      "title": "Marshalling and Cheering at Walk for Home (London, 2026)",
-      "what_youd_do": "Marshal and cheer on Shelter's fundraising walkers at an evening event at Leake Street Arches, keeping spirits high for them on the route.",
-      "commitment": "one_off",
-      "min_term_months": null,
-      "typical_shift_hours": 6.5,
-      "when": [
-        "weekday_evening"
-      ],
-      "specific_times": "Tuesday 8 December 2026, 4pm-10:30pm",
-      "activity": "fundraising",
-      "location_type": "in_person",
-      "who_can_apply": "individual",
-      "postcode_district": "SE1",
-      "stated_places": [
-        "London"
-      ],
-      "screening": {
-        "dbs": "unknown",
-        "references": null,
-        "interview": null,
-        "min_age": null,
-        "induction": null
-      },
-      "skills": [],
-      "eligibility": [],
-      "seasonal_window": null,
-      "next_intake": "2026-12-08",
-      "status": "open",
-      "apply_url": "https://england.shelter.org.uk/support_us/volunteer",
-      "url_specificity": "org_volunteer_page",
-      "org_id": "shelter",
-      "coords": null,
-      "provenance": {
-        "extracted_at": "2026-10-31T21:12:16+00:00",
-        "method": "platform",
-        "reviewed_by_human": false,
-        "confidence": 1.0,
-        "source_url": "https://england.shelter.org.uk/support_us/volunteer",
-        "verified_fields": [
-          "status",
-          "next_intake",
-          "specific_times",
-          "commitment"
-        ],
-        "unsupported_fields": [
-          "screening.dbs",
-          "screening.min_age"
-        ]
-      }
-    },
-    {
-      "id": "shelter-lived-experience-coordination",
-      "title": "Lived Experience Coordination Volunteer",
-      "what_youd_do": "Help run lived experience groups: schedule meetings, handle room bookings and logistics, keep attendance records current and help write reports and newsletters.",
-      "commitment": "unknown",
-      "min_term_months": null,
-      "typical_shift_hours": null,
-      "when": [
-        "weekday_daytime"
-      ],
-      "specific_times": "Mon-Fri 9am-5pm; about 7-14 hours a month, to be agreed",
-      "activity": "admin",
-      "location_type": "hybrid",
-      "who_can_apply": "individual",
-      "postcode_district": null,
-      "stated_places": [
-        "London"
-      ],
-      "screening": {
-        "dbs": "unknown",
-        "references": null,
-        "interview": null,
-        "min_age": null,
-        "induction": "Induction, access to learning and a copy of the volunteer handbook; reasonable expenses can be claimed."
-      },
-      "skills": [],
-      "eligibility": [],
-      "seasonal_window": null,
-      "next_intake": null,
-      "status": "open",
-      "apply_url": "https://app.betterimpact.com/PublicEnterprise/EnterpriseGvi?enterpriseGuid=3649308b-8a14-4513-8a59-a4087e2a2ee8&gviGuid=7e531ffc-a10e-4d58-ad2c-489dff161be7",
-      "url_specificity": "role",
-      "org_id": "shelter",
-      "coords": null,
-      "provenance": {
-        "extracted_at": "2026-10-17T22:08:14+00:00",
-        "method": "platform",
-        "reviewed_by_human": true,
-        "confidence": 1.0,
-        "source_url": "https://england.shelter.org.uk/support_us/volunteer",
-        "verified_fields": [
-          "status",
-          "specific_times"
-        ],
-        "unsupported_fields": [
-          "screening.dbs",
-          "screening.min_age",
-          "commitment",
-          "app.betterimpact.com: facts read from the charity's volunteering platform"
-        ]
-      }
-    },
-    {
       "id": "shelter-van-drivers-mate",
       "title": "Volunteer Van Driver's Mate",
       "what_youd_do": "Ride with a Shelter van driver around south London, collecting donated stock and furniture and delivering it between shops and pick-ups.",
@@ -370,6 +214,53 @@
         "unsupported_fields": [
           "screening.min_age",
           "app.betterimpact.com: facts read from the charity's volunteering platform"
+        ]
+      }
+    },
+    {
+      "id": "shelter-walk-for-home-marshal-2026",
+      "title": "Cheering at Walk for Home (London, 2026)",
+      "what_youd_do": "Marshal and cheer on Shelter's fundraising walkers at an evening event at Leake Street Arches, keeping spirits high for them on the route.",
+      "commitment": "one_off",
+      "min_term_months": null,
+      "typical_shift_hours": 6.5,
+      "when": [
+        "weekday_evening"
+      ],
+      "specific_times": "Tuesday 8 December 2026, 4pm-10:30pm",
+      "activity": "fundraising",
+      "location_type": "in_person",
+      "who_can_apply": "individual",
+      "postcode_district": "SE1",
+      "stated_places": [
+        "London"
+      ],
+      "screening": {
+        "dbs": "unknown",
+        "references": null,
+        "interview": null,
+        "min_age": null,
+        "induction": null
+      },
+      "skills": [],
+      "eligibility": [],
+      "seasonal_window": null,
+      "next_intake": "2026-12-08",
+      "status": "open",
+      "apply_url": "https://england.shelter.org.uk/support_us/volunteer",
+      "url_specificity": "org_volunteer_page",
+      "org_id": "shelter",
+      "coords": null,
+      "provenance": {
+        "extracted_at": "2026-11-30T09:33:19+00:00",
+        "method": "platform",
+        "reviewed_by_human": true,
+        "confidence": 0.0,
+        "source_url": "https://england.shelter.org.uk/support_us/volunteer",
+        "verified_fields": [],
+        "unsupported_fields": [
+          "screening.dbs",
+          "screening.min_age"
         ]
       }
     }

@@ -1,0 +1,77 @@
+[
+ {
+  "id": "crisis-skylight-welcome",
+  "basis": "not_on_board",
+  "reason": "Absent from the complete public Crisis Rosterfy list on 30 Nov (57 open offers, read twice with two sort orders, last page had no next page). Not confirmed by a direct token lookup."
+ },
+ {
+  "id": "crisis-christmas-driver",
+  "basis": "not_on_board",
+  "reason": "Absent from the complete public Crisis Rosterfy list on 30 Nov (57 open offers, read twice with two sort orders, last page had no next page). Not confirmed by a direct token lookup."
+ },
+ {
+  "id": "crisis-christmas-advice-caseworker-support",
+  "basis": "not_on_board",
+  "reason": "Absent from the complete public Crisis Rosterfy list on 30 Nov (57 open offers, read twice with two sort orders, last page had no next page). Not confirmed by a direct token lookup."
+ },
+ {
+  "id": "crisis-christmas-minibus-driver",
+  "basis": "not_on_board",
+  "reason": "Absent from the complete public Crisis Rosterfy list on 30 Nov (57 open offers, read twice with two sort orders, last page had no next page). Not confirmed by a direct token lookup."
+ },
+ {
+  "id": "crisis-christmas-av-support",
+  "basis": "not_on_board",
+  "reason": "Absent from the complete public Crisis Rosterfy list on 30 Nov (57 open offers, read twice with two sort orders, last page had no next page). Not confirmed by a direct token lookup."
+ },
+ {
+  "id": "crisis-christmas-chef",
+  "basis": "not_on_board",
+  "reason": "Absent from the complete public Crisis Rosterfy list on 30 Nov (57 open offers, read twice with two sort orders, last page had no next page). Not confirmed by a direct token lookup."
+ },
+ {
+  "id": "crisis-christmas-digital-it-support",
+  "basis": "not_on_board",
+  "reason": "Absent from the complete public Crisis Rosterfy list on 30 Nov (57 open offers, read twice with two sort orders, last page had no next page). Not confirmed by a direct token lookup."
+ },
+ {
+  "id": "crisis-christmas-operations",
+  "basis": "not_on_board",
+  "reason": "Absent from the complete public Crisis Rosterfy list on 30 Nov (57 open offers, read twice with two sort orders, last page had no next page). Not confirmed by a direct token lookup."
+ },
+ {
+  "id": "crisis-christmas-sports-facilitator",
+  "basis": "not_on_board",
+  "reason": "Absent from the complete public Crisis Rosterfy list on 30 Nov (57 open offers, read twice with two sort orders, last page had no next page). Not confirmed by a direct token lookup."
+ },
+ {
+  "id": "crisis-christmas-wellbeing",
+  "basis": "not_on_board",
+  "reason": "Absent from the complete public Crisis Rosterfy list on 30 Nov (57 open offers, read twice with two sort orders, last page had no next page). Not confirmed by a direct token lookup."
+ },
+ {
+  "id": "crisis-skylight-brent-admin",
+  "basis": "not_on_board",
+  "reason": "Absent from the complete public Crisis Rosterfy list on 30 Nov (57 open offers, read twice with two sort orders, last page had no next page). Not confirmed by a direct token lookup."
+ },
+ {
+  "id": "crisis-skylight-green-fingers-lead",
+  "basis": "not_on_board",
+  "reason": "Absent from the complete public Crisis Rosterfy list on 30 Nov (57 open offers, read twice with two sort orders, last page had no next page). Not confirmed by a direct token lookup."
+ },
+ {
+  "id": "sct-online-shop",
+  "basis": "not_on_charity_pages",
+  "reason": "Volunteer in Retail page lists Shop All-Rounder, Super Sorter, Front of House and Barista only; no online shop role"
+ },
+ {
+  "id": "spitalfields-crypt-trust-womens-group-volunteer",
+  "basis": "not_on_charity_pages",
+  "reason": "Other Volunteering Opportunities page now lists only Restoration Station; no women's group role on any SCT volunteering page"
+ },
+ {
+  "id": "spitalfields-crypt-trust-yoga-movement",
+  "basis": "not_on_charity_pages",
+  "reason": "Other Volunteering Opportunities page now lists only Restoration Station; no yoga or movement role on any SCT volunteering page"
+ }
+]
